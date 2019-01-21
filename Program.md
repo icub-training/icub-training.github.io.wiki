@@ -1,7 +1,7 @@
 # Program
 
 | 📆      | :clock9:    | 🏫 Topic | 👨‍🏫 Instructors |
-| :---:   | :---:       | :--- | :---: |
+| :---:   | :---:       | :--- | :--- |
 | 11/02   | 09:00-10:30 | Welcome, troubleshooting installation | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
 |         | 11:00-12:00 | YARP: introduction | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
 |         | 14:00-18:00 | YARP: ports HW abstraction | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
