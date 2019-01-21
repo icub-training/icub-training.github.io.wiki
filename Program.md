@@ -1,5 +1,3 @@
-# Program
-
 | 📆      | :clock9:    | 🏫 Topic | 👨‍🏫 Instructors |
 | :---:   | :---:       | :--- | :--- |
 | 11/02   | 09:00-10:30 | Welcome, troubleshooting installation | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
