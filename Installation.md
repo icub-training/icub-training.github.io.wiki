@@ -52,7 +52,7 @@ export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:${ROBOT_INSTALL}/lib:${ROBOT_INSTALL}/
 export YARP_DATA_DIRS=${ROBOT_INSTALL}/share/yarp:${ROBOT_INSTALL}/share/iCub:${ROBOT_INSTALL}/share/ICUBcontrib
 ```
 
-Append the file to the main `~/.bashrc`:
+Append the file to the main `~/.bashrc` by doing:
 ```sh
 $ echo "source ~/.bashrc-dev" >> ~/.bashrc
 ```
