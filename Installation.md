@@ -1,7 +1,7 @@
 ## Introduction
 Official guidelines for installing the software on different platforms can be browsed on our online [manual](http://wiki.icub.org/wiki/ICub_Software_Installation).
 
-Below you'll find the required steps for targeting a **Ubuntu 18.04.1 LTS** system.
+Below you'll find the required steps for targeting a **Ubuntu 18.04.1 LTS** system. You might also consider relying on a VM.
 
 ## Dependencies
 ### Essentials
