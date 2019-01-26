@@ -7,7 +7,7 @@
 | 12/02 | 09:00 10:30 | Joint control w/ tutorials | [@pattacini](https://github.com/pattacini) |
 | | 11:00 12:30 | Cartesian control w/ tutorials & assignments | [@pattacini](https://github.com/pattacini) |
 | | 14:00 16:00 | Robot vision w/ tutorials & assignments | [@vtikha](https://github.com/vtikha) |
-| | 16:30 18:00 | Ecosystem & Robot setup | [@pattacini](https://github.com/pattacini) |
+| | 16:30 18:00 | Ecosystem & robot setup | [@pattacini](https://github.com/pattacini) |
 | 13/02 | 09:00 10:30 | Demo showcase & training: object detection & recognition | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
 | | 11:00 12:30 | Demo showcase & training: pose estimation | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
 | | 14:00 16:00 | Demo showcase & training: stt/tts and facial recognition | [@vtikha](https://github.com/vtikha) |
