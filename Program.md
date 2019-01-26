@@ -1,7 +1,7 @@
 | 📆 | :clock9: | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :---: | :--- | :--- |
 | 11/02 | 09:00 10:30 | Welcome, troubleshooting installation | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
-| | 11:00 12:30 | YARP: introduction, pumbling, HW abstraction w/ tutorials | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
+| | 11:00 12:30 | YARP: pumbling, HW abstraction w/ tutorials | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
 | | 14:00 16:00 | YARP: application development w/ tutorials | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
 | | 16:30 18:00 | YARP: assignments | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
 | 12/02 | 09:00 10:30 | Joint control w/ tutorials | [@pattacini](https://github.com/pattacini) |
