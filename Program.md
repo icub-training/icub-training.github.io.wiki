@@ -15,7 +15,7 @@
 | 14/02 | 09:00 10:30 | Robot HW description | [@randaz81](https://github.com/randaz81) |
 | | 11:00 12:30 | Robot low-level infrastructure | [@randaz81](https://github.com/randaz81) |
 | | 14:00 16:00 | Robot dynamics for whole body control w/ tutorials | |
-| | 16:30 18:00 | Whole body control: assignments| |
+| | 16:30 18:00 | Robot dynamics for whole body control w/ tutorials | |
 | 15/02 | 09:00 10:30 | Assignment & recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
 | | 11:00 12:30 | Assignment & recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
 | | 14:00 16:00 | Assignment & recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
