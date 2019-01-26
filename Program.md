@@ -12,7 +12,7 @@
 | | 11:00 12:30 | Demo showcase & training | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
 | | 14:00 16:00 | Demo showcase & training | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
 | | 16:30 18:00 | Robot scripting | [@vtikha](https://github.com/vtikha) |
-| 14/02 | 09:00 10:30 | Robot HW | [@randaz81](https://github.com/randaz81) |
+| 14/02 | 09:00 10:30 | Robot HW description | [@randaz81](https://github.com/randaz81) |
 | | 11:00 12:30 | Robot low-level infrastructure | [@randaz81](https://github.com/randaz81) |
 | | 14:00 16:00 | Robot dynamics w/ tutorials | |
 | | 16:30 18:00 | Robot dynamics: assignments| |
