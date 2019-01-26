@@ -16,7 +16,7 @@
 | | 11:00 12:30 | Robot low-level infrastructure | [@randaz81](https://github.com/randaz81) |
 | | 14:00 16:00 | Robot dynamics w/ tutorials | |
 | | 16:30 18:00 | Robot dynamics: assignments| |
-| 15/02 | 09:00 10:30 | Assignment & Recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
-| | 11:00 12:30 | Assignment & Recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
-| | 14:00 16:00 | Assignment & Recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
-| | 16:30 18:00 | Assignment & Recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
+| 15/02 | 09:00 10:30 | Assignment & recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
+| | 11:00 12:30 | Assignment & recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
+| | 14:00 16:00 | Assignment & recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
+| | 16:30 18:00 | Assignment & recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
