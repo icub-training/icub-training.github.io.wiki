@@ -16,7 +16,7 @@
 | | 11:00 12:30 | Robot low-level infrastructure | [@randaz81](https://github.com/randaz81) |
 | | 14:00 16:00 | Robot dynamics for whole body control w/ tutorials | |
 | | 16:30 18:00 | Robot dynamics for whole body control w/ tutorials | |
-| 15/02 | 09:00 10:30 | Assignment and/or AOB | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
-| | 11:00 12:30 | Assignment and/or AOB| [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
-| | 14:00 16:00 | Assignment and/or AOB | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
-| | 16:30 18:00 | Assignment and/or AOB | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
+| 15/02 | 09:00 10:30 | Development for SPIEF 2019 and/or AOB | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
+| | 11:00 12:30 | Development for SPIEF 2019 and/or AOB| [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
+| | 14:00 16:00 | Development for SPIEF 2019 and/or AOB | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
+| | 16:30 18:00 | Development for SPIEF 2019 and/or AOB | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
