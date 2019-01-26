@@ -8,14 +8,14 @@
 | | 11:00 12:30 | Cartesian control w/ tutorials & assignments | [@pattacini](https://github.com/pattacini) |
 | | 14:00 16:00 | Robot vision w/ tutorials & assignments | [@vtikha](https://github.com/vtikha) |
 | | 16:30 18:00 | Ecosystem & Robot setup | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
-| 13/02 | 09:00 10:30 | Demo showcase & training | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
-| | 11:00 12:30 | Demo showcase & training | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
-| | 14:00 16:00 | Demo showcase & training | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
+| 13/02 | 09:00 10:30 | Demo showcase & training: object detection & recognition | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
+| | 11:00 12:30 | Demo showcase & training: pose estimation | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
+| | 14:00 16:00 | Demo showcase & training: stt/tts and facial recognition | [@vtikha](https://github.com/vtikha) |
 | | 16:30 18:00 | Robot scripting | [@vtikha](https://github.com/vtikha) |
 | 14/02 | 09:00 10:30 | Robot HW description | [@randaz81](https://github.com/randaz81) |
 | | 11:00 12:30 | Robot low-level infrastructure | [@randaz81](https://github.com/randaz81) |
 | | 14:00 16:00 | Robot dynamics for whole body control w/ tutorials | |
-| | 16:30 18:00 | Assignments| |
+| | 16:30 18:00 | Whole body control: assignments| |
 | 15/02 | 09:00 10:30 | Assignment & recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
 | | 11:00 12:30 | Assignment & recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
 | | 14:00 16:00 | Assignment & recap | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
