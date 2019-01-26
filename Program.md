@@ -2,7 +2,7 @@
 | :---: | :---: | :--- | :--- |
 | 11/02 | 09:00-10:00 | Welcome, troubleshooting installation | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
 | | 10:30-12:30 | YARP: introduction, pumbling, HW abstraction | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
-| | 14:00-16:00 | YARP: application development | [@drdanz](https://github.com/drdanz) [@aerydna]
+| | 14:00-16:00 | YARP: application development | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
 | | 16:30-18:00 | YARP: examples, assignments | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
 | 12/02 | 09:00-12:00 | YARP: application development | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
 | | 14:00-15:30 | Ecosystem & Robot setup | [@pattacini](https://github.com/pattacini) |
