@@ -7,12 +7,12 @@
 | 12/02 | 09:00 10:30 | Joint control w/ tutorials | [@pattacini](https://github.com/pattacini) |
 | | 11:00 12:30 | Cartesian control w/ tutorials & assignments | [@pattacini](https://github.com/pattacini) |
 | | 14:00 16:00 | Robot vision w/ tutorials & assignments | [@vtikha](https://github.com/vtikha) |
-| | 16:30 18:00 | Ecosystem & robot setup | [@pattacini](https://github.com/pattacini) [julijenv](https://github.com/orgs/icub-training/people/julijenv) |
+| | 16:30 18:00 | Ecosystem & robot setup | [@pattacini](https://github.com/pattacini) [@julijenv](https://github.com/orgs/icub-training/people/julijenv) |
 | 13/02 | 09:00 10:30 | Demo showcase & training: object detection & recognition | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
 | | 11:00 12:30 | Demo showcase & training: pose estimation | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
 | | 14:00 16:00 | Demo showcase & training: stt/tts and facial recognition | [@vtikha](https://github.com/vtikha) |
 | | 16:30 18:00 | Robot scripting | [@vtikha](https://github.com/vtikha) |
-| 14/02 | 09:00 10:30 | Robot HW description | [@randaz81](https://github.com/randaz81) [julijenv](https://github.com/orgs/icub-training/people/julijenv) |
+| 14/02 | 09:00 10:30 | Robot HW description | [@randaz81](https://github.com/randaz81) [@julijenv](https://github.com/orgs/icub-training/people/julijenv) |
 | | 11:00 12:30 | Robot low-level infrastructure | [@randaz81](https://github.com/randaz81) |
 | | 14:00 16:00 | Robot dynamics for whole body control w/ tutorials | |
 | | 16:30 18:00 | Robot dynamics for whole body control w/ tutorials | |
