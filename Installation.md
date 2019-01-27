@@ -22,6 +22,14 @@ $ sudo apt update
 $ sudo apt install icub-common
 ```
 
+### Gazebo dependencies
+```sh
+$ sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-stable.list'
+$ wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
+$ sudo apt update
+$ sudo apt install gazebo9 libgazebo9-dev
+```
+
 ## Environment Variables
 The user can arrange for his/her own way to build the software. Here we suggest a possible way:
 
