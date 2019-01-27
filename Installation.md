@@ -63,10 +63,9 @@ export PATH=${PATH}:${ROBOT_INSTALL}/bin
 export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:${ROBOT_INSTALL}/lib:${ROBOT_INSTALL}/lib/rtf
 export YARP_DATA_DIRS=${ROBOT_INSTALL}/share/yarp:${ROBOT_INSTALL}/share/iCub:${ROBOT_INSTALL}/share/ICUBcontrib:${ROBOT_INSTALL}/share/icub-models/iCub
 
-export ROS_PACKAGE_PATH=${ROBOT_CODE}/icub-models/build
-export GAZEBO_PLUGIN_PATH=${ROBOT_CODE}/gazebo-yarp-plugins-installed/lib
+export GAZEBO_PLUGIN_PATH=${GAZEBO_PLUGIN_PATH}:${ROBOT_INSTALL}/lib
 export GAZEBO_MODEL_PATH=${GAZEBO_MODEL_PATH}:${ROBOT_INSTALL}/share:${ROBOT_INSTALL}/share/gazebo/models:${ROBOT_INSTALL}/share/iCub/robots
-export GAZEBO_RESOURCE_PATH=${ROBOT_CODE}/icub-gazebo
+export GAZEBO_RESOURCE_PATH=${GAZEBO_RESOURCE_PATH}:${ROBOT_CODE}/icub-gazebo
 ```
 
 Call the file `~/.bashrc-dev` from `~/.bashrc` by doing:
