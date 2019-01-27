@@ -84,6 +84,9 @@ $ git clone https://github.com/robotology/robot-testing.git
 $ git clone https://github.com/robotology/yarp.git
 $ git clone https://github.com/robotology/icub-main.git
 $ git clone https://github.com/robotology/icub-contrib-common.git
+$ git clone https://github.com/robotology/idyntree.git
+$ git clone https://github.com/robotology/gazebo-yarp-plugins.git
+$ git clone https://github.com/robotology/icub-models.git
 ```
 
 ## Build the code
@@ -141,6 +144,33 @@ $ make install
 ### Build `icub-contrib`
 ```sh
 $ cd $ROBOT_CODE/icub-contrib-common
+$ mkdir build && cd build
+$ cmake .. \
+        -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL
+$ make install
+```
+
+### Build `idyntree`
+```sh
+$ cd $ROBOT_CODE/idyntree
+$ mkdir build && cd build
+$ cmake .. \
+        -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL
+$ make install
+```
+
+### Build `gazebo-yarp-plugins`
+```sh
+$ cd $ROBOT_CODE/gazebo-yarp-plugins
+$ mkdir build && cd build
+$ cmake .. \
+        -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL
+$ make install
+```
+
+### Build `icub-models`
+```sh
+$ cd $ROBOT_CODE/icub-models
 $ mkdir build && cd build
 $ cmake .. \
         -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL
