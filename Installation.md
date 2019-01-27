@@ -51,13 +51,22 @@ export RTF_DIR=${ROBOT_INSTALL}
 export YARP_DIR=${ROBOT_INSTALL}
 export ICUB_DIR=${ROBOT_INSTALL}
 export ICUBcontrib_DIR=${ROBOT_INSTALL}
+export iDynTree_DIR=${ROBOT_INSTALL}
 
 export YARP_COLORED_OUTPUT=1
+
+source /usr/share/gazebo/setup.sh
+export GAZEBO_PLUGIN_ROOT=${ROBOT_CODE}/gazebo-yarp-plugins
 
 export CMAKE_PREFIX_PATH=${ROBOT_INSTALL}
 export PATH=${PATH}:${ROBOT_INSTALL}/bin
 export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:${ROBOT_INSTALL}/lib:${ROBOT_INSTALL}/lib/rtf
-export YARP_DATA_DIRS=${ROBOT_INSTALL}/share/yarp:${ROBOT_INSTALL}/share/iCub:${ROBOT_INSTALL}/share/ICUBcontrib
+export YARP_DATA_DIRS=${ROBOT_INSTALL}/share/yarp:${ROBOT_INSTALL}/share/iCub:${ROBOT_INSTALL}/share/ICUBcontrib:${ROBOT_INSTALL}/share/icub-models/iCub
+
+export ROS_PACKAGE_PATH=${ROBOT_CODE}/icub-models/build
+export GAZEBO_PLUGIN_PATH=${ROBOT_CODE}/gazebo-yarp-plugins-installed/lib
+export GAZEBO_MODEL_PATH=${ROBOT_CODE}/icub-models/build/iCub/robots:${ROBOT_CODE}/icub-models/build:${ROBOT_CODE}/icub-gazebo
+export GAZEBO_RESOURCE_PATH=${ROBOT_CODE}/icub-gazebo
 ```
 
 Call the file `~/.bashrc-dev` from `~/.bashrc` by doing:
