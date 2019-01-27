@@ -61,7 +61,7 @@ export GAZEBO_PLUGIN_ROOT=${ROBOT_CODE}/gazebo-yarp-plugins
 export CMAKE_PREFIX_PATH=${ROBOT_INSTALL}
 export PATH=${PATH}:${ROBOT_INSTALL}/bin
 export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:${ROBOT_INSTALL}/lib:${ROBOT_INSTALL}/lib/rtf
-export YARP_DATA_DIRS=${ROBOT_INSTALL}/share/yarp:${ROBOT_INSTALL}/share/iCub:${ROBOT_INSTALL}/share/ICUBcontrib:${ROBOT_INSTALL}/share/icub-models/iCub
+export YARP_DATA_DIRS=${ROBOT_INSTALL}/share/yarp:${ROBOT_INSTALL}/share/iCub:${ROBOT_INSTALL}/share/ICUBcontrib
 
 export GAZEBO_PLUGIN_PATH=${GAZEBO_PLUGIN_PATH}:${ROBOT_INSTALL}/lib
 export GAZEBO_MODEL_PATH=${GAZEBO_MODEL_PATH}:${ROBOT_INSTALL}/share:${ROBOT_INSTALL}/share/gazebo/models:${ROBOT_INSTALL}/share/iCub/robots
