@@ -86,6 +86,7 @@ $ git clone https://github.com/robotology/icub-contrib-common.git
 $ git clone https://github.com/robotology/idyntree.git
 $ git clone https://github.com/robotology/gazebo-yarp-plugins.git
 $ git clone https://github.com/robotology/icub-models.git
+$ git clone https://github.com/robotology/icub-gazebo.git
 ```
 
 ## Build the code
@@ -172,6 +173,16 @@ $ make install
 ### Build `icub-models`
 ```sh
 $ cd $ROBOT_CODE/icub-models
+$ mkdir build && cd build
+$ cmake .. \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL
+$ make install
+```
+
+### Build `icub-gazebo`
+```sh
+$ cd $ROBOT_CODE/icub-gazebo
 $ mkdir build && cd build
 $ cmake .. \
         -DCMAKE_BUILD_TYPE=Release \
