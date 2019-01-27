@@ -52,20 +52,19 @@ export YARP_DIR=${ROBOT_INSTALL}
 export ICUB_DIR=${ROBOT_INSTALL}
 export ICUBcontrib_DIR=${ROBOT_INSTALL}
 export iDynTree_DIR=${ROBOT_INSTALL}
-
 export YARP_COLORED_OUTPUT=1
+export YARP_DATA_DIRS=${ROBOT_INSTALL}/share/yarp:${ROBOT_INSTALL}/share/iCub:${ROBOT_INSTALL}/share/ICUBcontrib
 
+# Gazebo related exports
 source /usr/share/gazebo/setup.sh
 export GAZEBO_PLUGIN_ROOT=${ROBOT_CODE}/gazebo-yarp-plugins
+export GAZEBO_PLUGIN_PATH=${GAZEBO_PLUGIN_PATH}:${ROBOT_INSTALL}/lib
+export GAZEBO_MODEL_PATH=${GAZEBO_MODEL_PATH}:${ROBOT_INSTALL}/share:${ROBOT_INSTALL}/share/gazebo/models:${ROBOT_INSTALL}/share/iCub/robots
+export GAZEBO_RESOURCE_PATH=${GAZEBO_RESOURCE_PATH}:${ROBOT_CODE}/icub-gazebo
 
 export CMAKE_PREFIX_PATH=${ROBOT_INSTALL}
 export PATH=${PATH}:${ROBOT_INSTALL}/bin
 export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:${ROBOT_INSTALL}/lib:${ROBOT_INSTALL}/lib/rtf
-export YARP_DATA_DIRS=${ROBOT_INSTALL}/share/yarp:${ROBOT_INSTALL}/share/iCub:${ROBOT_INSTALL}/share/ICUBcontrib
-
-export GAZEBO_PLUGIN_PATH=${GAZEBO_PLUGIN_PATH}:${ROBOT_INSTALL}/lib
-export GAZEBO_MODEL_PATH=${GAZEBO_MODEL_PATH}:${ROBOT_INSTALL}/share:${ROBOT_INSTALL}/share/gazebo/models:${ROBOT_INSTALL}/share/iCub/robots
-export GAZEBO_RESOURCE_PATH=${GAZEBO_RESOURCE_PATH}:${ROBOT_CODE}/icub-gazebo
 ```
 
 Call the file `~/.bashrc-dev` from `~/.bashrc` by doing:
