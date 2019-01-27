@@ -65,7 +65,7 @@ export YARP_DATA_DIRS=${ROBOT_INSTALL}/share/yarp:${ROBOT_INSTALL}/share/iCub:${
 
 export ROS_PACKAGE_PATH=${ROBOT_CODE}/icub-models/build
 export GAZEBO_PLUGIN_PATH=${ROBOT_CODE}/gazebo-yarp-plugins-installed/lib
-export GAZEBO_MODEL_PATH=${ROBOT_CODE}/icub-models/build/iCub/robots:${ROBOT_CODE}/icub-models/build:${ROBOT_CODE}/icub-gazebo
+export GAZEBO_MODEL_PATH=${GAZEBO_MODEL_PATH}:${ROBOT_INSTALL}/share:${ROBOT_INSTALL}/share/gazebo/models:${ROBOT_INSTALL}/share/iCub/robots
 export GAZEBO_RESOURCE_PATH=${ROBOT_CODE}/icub-gazebo
 ```
 
@@ -155,6 +155,7 @@ $ make install
 $ cd $ROBOT_CODE/idyntree
 $ mkdir build && cd build
 $ cmake .. \
+        -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL
 $ make install
 ```
@@ -164,6 +165,7 @@ $ make install
 $ cd $ROBOT_CODE/gazebo-yarp-plugins
 $ mkdir build && cd build
 $ cmake .. \
+        -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL
 $ make install
 ```
@@ -173,13 +175,24 @@ $ make install
 $ cd $ROBOT_CODE/icub-models
 $ mkdir build && cd build
 $ cmake .. \
+        -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_INSTALL_PREFIX=$ROBOT_INSTALL
 $ make install
 ```
 
-### Enable YARP autocompletion
+## Enable YARP autocompletion
 ```sh
 $ sudo ln -s $ROBOT_CODE/yarp/scripts/yarp_completion /etc/bash_completion.d/yarp_completion
+```
+
+## Download datasets
+```sh
+$ cd $ROBOT_CODE
+$ mkdir datasets && cd datasets
+$ wget http://www.icub.org/download/software/datasetplayer-demo/testData_20120803_095402.zip
+$ wget http://www.icub.org/download/software/datasetplayer-demo/dataDisparity.zip
+$ unzip testData_20120803_095402.zip
+$ unzip dataDisparity.zip
 ```
 
 ## Test your installation
