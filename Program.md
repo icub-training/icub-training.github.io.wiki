@@ -14,8 +14,8 @@
 | | 16:30 18:00 | Robot scripting | [@vtikha](https://github.com/vtikha) |
 | 14/02 | 09:00 10:30 | Robot HW description | [@randaz81](https://github.com/randaz81) [@julijenv](https://github.com/orgs/icub-training/people/julijenv) |
 | | 11:00 12:30 | Robot low-level infrastructure | [@randaz81](https://github.com/randaz81) |
-| | 14:00 16:00 | Robot dynamics for whole body control w/ tutorials | |
-| | 16:30 18:00 | Robot dynamics for whole body control w/ tutorials | |
+| | 14:00 16:00 | Robot dynamics for whole body control w/ tutorials | [@gabrielenava](https://github.com/gabrielenava) [@S-Dafarra](https://github.com/S-Dafarra) |
+| | 16:30 18:00 | Robot dynamics for whole body control w/ tutorials | [@gabrielenava](https://github.com/gabrielenava) [@S-Dafarra](https://github.com/S-Dafarra) |
 | 15/02 | 09:00 10:30 | Development for SPIEF 2019 and/or AOB | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
 | | 11:00 12:30 | Development for SPIEF 2019 and/or AOB| [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
 | | 14:00 16:00 | Development for SPIEF 2019 and/or AOB | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
