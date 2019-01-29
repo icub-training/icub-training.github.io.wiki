@@ -3,6 +3,8 @@ Official guidelines for installing the software on different platforms can be br
 
 Below you'll find the required steps for targeting a **Ubuntu 18.04.1 LTS** system. You might also consider relying on a VM.
 
+For installation instructions on macOS please follow the following [instructions](https://github.com/icub-training/icub-training.github.io/wiki/Installation-on-MacOS).
+
 ## Dependencies
 ### Essentials
 ```sh
