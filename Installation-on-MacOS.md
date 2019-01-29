@@ -6,7 +6,7 @@ Once installed, you need to install the Command Line Tools. To do this, open `Xc
 
 If you do not see the option install Command Line Tools, run the following on a terminal
 
-`xcode-select --install`
+```xcode-select --install```
 
 Once this is done, you can now continue with the next installation steps.
 
@@ -14,43 +14,45 @@ Once this is done, you can now continue with the next installation steps.
 
 Please install Homebrew using the following commands or visit and follow the official installation steps
 
-`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+```ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
 After the installation, you can run the following command to check if your setup has been successful:
 
-`brew doctor`
+```brew doctor```
 
 Updating and upgrading pre-existent Homebrew versions
 
 If you had Homebrew already installed on your system, update and upgrade:
 
-`brew update`
-
-`brew upgrade`
+```
+brew update
+brew upgrade
+```
 
 Here we provide information for installing the YARP dependencies via Homebrew. In order to install the YARP dependencies enter the following command in a terminal:
 
 * For compiling the required bindings (LUA, JAVA, PYTHON etc) you need swig
 
-`brew install swig`
+```brew install swig```
 
 * For compiling the Qt5 GUIS:
 
-`brew install qt5`
+```brew install qt5```
 
 Now, add the environmental variable for Qt5
 
-`cd ~`
-
-`open -a TextEdit .bash_profile` (if the file does not exists type `touch .bash_profile` beforehand.
+```
+cd ~
+open -a TextEdit .bash_profile
+``` 
+(if the file does not exists type `touch .bash_profile` beforehand.
 
 and copy the following line
 
-`export Qt5_DIR=/usr/local/opt/qt5/lib/cmake`
-
+```export Qt5_DIR=/usr/local/opt/qt5/lib/cmake```
 
 To refresh and load these environment settings type:
 
-`source ~/.bash_profile`
+```source ~/.bash_profile```
 
 
 Then follow the instructions as per Ubuntu 18 [here](https://github.com/icub-training/icub-training.github.io/wiki/Installation#download-the-code)
