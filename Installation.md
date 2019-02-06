@@ -11,9 +11,8 @@ For installation instructions on **macOS** are available at this [wiki page](Ins
 $ sudo apt update
 $ sudo apt install build-essential
 $ sudo apt install git
-$ sudo apt install cmake
-$ sudo apt install cmake-curses-gui
-$ sudo apt install libedit-dev
+$ sudo apt install cmake cmake-curses-gui
+$ sudo apt install libedit-dev libxml2-dev
 ```
 
 ### YARP dependencies
