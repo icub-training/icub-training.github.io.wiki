@@ -123,7 +123,8 @@ $ cmake .. \
         -DYARP_COMPILE_RTF_ADDONS=ON \
         -DCREATE_GUIS=ON \
         -DCREATE_LIB_MATH=ON \
-        -DCREATE_DEVICE_LIBRARY_MODULES=ON
+        -DCREATE_DEVICE_LIBRARY_MODULES=ON \
+        -DENABLE_yarpmod_fakeMotionControl=ON
 $ make install
 ```
 
