@@ -3,6 +3,7 @@
 ### Prerequisites
 Participants are required to:
 - 💻 bring their **own laptop**
+- 🎓 have a basic knowledge of C++.
 - 📦 **install** the intended software beforehand
 - 📝 sign up for **GitHub**
 - 👥 subscribe to the team [**trainees**](https://github.com/orgs/icub-training/teams/trainees) (upon invitation)
