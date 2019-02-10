@@ -5,7 +5,7 @@
 | | 11:00 12:30 | YARP: pumbling, HW abstraction w/ tutorials | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
 | | 12:30 14:00 | Lunch @ break area | |
 | | 14:00 16:00 | YARP: application development w/ tutorials | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
-| | 16:30 18:00 | YARP: assignments | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
+| | 16:30 18:00 | YARP: assignments | [@aerydna](https://github.com/aerydna) |
 | 12/02 | 09:00 10:30 | Joint control w/ tutorials | [@pattacini](https://github.com/pattacini) |
 | | 10:30 11:00 | Coffe break | |
 | | 11:00 12:30 | Cartesian control w/ tutorials & assignments | [@pattacini](https://github.com/pattacini) |
