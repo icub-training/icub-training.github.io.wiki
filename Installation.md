@@ -154,6 +154,7 @@ $ make install
 ### Build `idyntree`
 ```sh
 $ cd $ROBOT_CODE/idyntree
+$ git checkout devel
 $ mkdir build && cd build
 $ cmake .. \
         -DCMAKE_BUILD_TYPE=Release \
@@ -164,6 +165,7 @@ $ make install
 ### Build `gazebo-yarp-plugins`
 ```sh
 $ cd $ROBOT_CODE/gazebo-yarp-plugins
+$ git checkout devel
 $ mkdir build && cd build
 $ cmake .. \
         -DCMAKE_BUILD_TYPE=Release \
