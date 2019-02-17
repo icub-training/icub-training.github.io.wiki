@@ -32,11 +32,11 @@
 | 16:30-18:00 | Ecosystem & robot setup | [@pattacini](https://github.com/pattacini) [@julijenv](https://github.com/orgs/icub-training/people/julijenv) |
 
 - 📖 [Motor Control](../blob/master/material/slides/motor-control.pdf)
+- 📖 [Motor Vision](../blob/master/material/slides/robotVision.pdf)
 - 🔨 [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
 - 🔨 [`tutorial_cartesian-interface`](https://github.com/vvv-school/cartesian-interface)
 - 🔨 [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
 - 🎖 [`assignment_make-it-roll`](https://github.com/vvv-school/assignment_make-it-roll)
-- 📖 [Motor Vision](../blob/master/material/slides/robotVision.pdf)
 - 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob)
 
 ---
