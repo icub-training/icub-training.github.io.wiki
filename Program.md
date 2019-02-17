@@ -50,10 +50,10 @@
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
-| 09:00-10:30 | Development for SPIEF 2019 and/or AOB | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
+| 09:00-10:30 | Development for SPIEF 2019 and/or AOB | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
 | 10:30-11:00 | ☕️ Coffe break | |
-| 11:00-12:30 | Development for SPIEF 2019 and/or AOB| [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
+| 11:00-12:30 | Development for SPIEF 2019 and/or AOB| [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
 | 12:30-14:00 | 🍝 Lunch | |
-| 14:00-16:00 | Development for SPIEF 2019 and/or AOB | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
+| 14:00-16:00 | Development for SPIEF 2019 and/or AOB | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
 | 16:00-16:30 | ☕️ Coffe break | |
-| 16:30-18:00 | Development for SPIEF 2019 and/or AOB | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
+| 16:30-18:00 | Development for SPIEF 2019 and/or AOB | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
