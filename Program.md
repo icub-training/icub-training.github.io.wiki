@@ -13,6 +13,7 @@
 ### 📆 Day 2
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
+| :---: | :--- | :--- |
 | 09:00 10:30 | Joint control w/ tutorials | [@pattacini](https://github.com/pattacini) |
 | 10:30 11:00 | ☕️ Coffe break | |
 | 11:00 12:30 | Cartesian control w/ tutorials & assignments | [@pattacini](https://github.com/pattacini) |
@@ -24,6 +25,7 @@
 ### 📆 Day 3
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
+| :---: | :--- | :--- |
 | 09:00 10:30 | Demo showcase & training: object detection & recognition | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
 | 10:30 11:00 | ☕️ Coffe break | |
 | 11:00 12:30 | Demo showcase & training: pose estimation | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
@@ -35,6 +37,7 @@
 ### 📆 Day 4
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
+| :---: | :--- | :--- |
 | 09:00 10:30 | Robot HW description | [@randaz81](https://github.com/randaz81) [@julijenv](https://github.com/orgs/icub-training/people/julijenv) |
 | 10:30 11:00 | ☕️ Coffe break | |
 | 11:00 12:30 | Robot low-level infrastructure | [@randaz81](https://github.com/randaz81) |
@@ -46,6 +49,7 @@
 ### 📆 Day 5
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
+| :---: | :--- | :--- |
 | 09:00 10:30 | Development for SPIEF 2019 and/or AOB | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
 | 10:30 11:00 | ☕️ Coffe break | |
 | 11:00 12:30 | Development for SPIEF 2019 and/or AOB| [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
