@@ -17,6 +17,8 @@
 - 🔨 [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
 - 🎖 [`assignment_yarp-find-rgb`](https://github.com/vvv-school/assignment_yarp-find-rgb)
 
+---
+
 ### 📆 Day 2
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
@@ -28,6 +30,16 @@
 | 14:00-16:00 | Robot vision w/ tutorials & assignments | [@vtikha](https://github.com/vtikha) |
 | 16:00-16:30 | ☕️ Coffe break | |
 | 16:30-18:00 | Ecosystem & robot setup | [@pattacini](https://github.com/pattacini) [@julijenv](https://github.com/orgs/icub-training/people/julijenv) |
+
+- 📖 [Motor Control](../blob/master/material/slides/motor-control.pdf)
+- 🔨 [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
+- 🔨 [`tutorial_cartesian-interface`](https://github.com/vvv-school/cartesian-interface)
+- 🔨 [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
+- 🎖 [`assignment_make-it-roll`](https://github.com/vvv-school/assignment_make-it-roll)
+- 📖 [Motor Vision](../blob/master/material/slides/robotVision.pdf)
+- 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob)
+
+---
 
 ### 📆 Day 3
 
@@ -41,6 +53,8 @@
 | 16:00-16:30 | ☕️ Coffe break | |
 | 16:30-18:00 | Robot scripting | [@vtikha](https://github.com/vtikha) |
 
+---
+
 ### 📆 Day 4
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
@@ -52,6 +66,12 @@
 | 14:00-16:00 | Robot dynamics w/ tutorials | [@gabrielenava](https://github.com/gabrielenava) [@S-Dafarra](https://github.com/S-Dafarra) |
 | 16:00-16:30 | ☕️ Coffe break | |
 | 16:30-18:00 | Robot dynamics w/ tutorials | [@gabrielenava](https://github.com/gabrielenava) [@S-Dafarra](https://github.com/S-Dafarra) |
+
+- 📖 [Robot Dynamics for Whole Body Control](../blob/master/material/slides/fromRigidBodyToFloatingBaseDyn.pdf)
+- 📖 [Free Floating Dynamics Library](../blob/master/material/slides/idyntree.pdf)
+- 🔨 [`tutorial_impedance-control`](https://github.com/vvv-school/tutorial_impedance-control)
+
+---
 
 ### 📆 Day 5
 
