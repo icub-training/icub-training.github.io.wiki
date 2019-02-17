@@ -10,6 +10,13 @@
 | 16:00-16:30 | ☕️ Coffe break | |
 | 16:30-18:00 | YARP: assignments | [@aerydna](https://github.com/aerydna) |
 
+- 📖 [Introduction to YARP](../blob/master/material/slides/yarp.pdf)
+- 🔨 [`tutorial_yarp-basics`](https://github.com/vvv-school/tutorial_yarp-basics)
+- 🔨 [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
+- 🔨 [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
+- 🔨 [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
+- 🎖 [`assignment_yarp-find-rgb`](https://github.com/vvv-school/assignment_yarp-find-rgb)
+
 ### 📆 Day 2
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
