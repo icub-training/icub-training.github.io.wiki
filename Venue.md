@@ -1,4 +1,4 @@
-The iCub training will be host at the [Center for Robotics Technologies][1] by the **Istituto Italiano di Tecnologia**.
+The iCub training will be hosted at the [Center for Robotics Technologies][1] by the **Istituto Italiano di Tecnologia**.
 
 Address: **Via San Quirico 19D, 16163 Genoa**
 
