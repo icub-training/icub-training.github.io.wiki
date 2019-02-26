@@ -67,6 +67,7 @@
 | 16:00-16:30 | ☕️ Coffe break | |
 | 16:30-18:00 | Robot dynamics w/ tutorials | [@gabrielenava](https://github.com/gabrielenava) [@S-Dafarra](https://github.com/S-Dafarra) |
 
+- 📖 [iCub HW & FW](../blob/master/material/slides/hardware-firmware.pdf)
 - 📖 [Robot Dynamics for Whole Body Control](../blob/master/material/slides/fromRigidBody2FloatingBaseDyn.pdf)
 - 📖 [Free Floating Dynamics Library](../blob/master/material/slides/idyntree.pdf)
 - 🔨 [`tutorial_impedance-control`](https://github.com/vvv-school/tutorial_impedance-control)
