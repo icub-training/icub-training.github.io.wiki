@@ -7,7 +7,7 @@ we provide for the training (see below).
 This is methodologically relevant as we aim to maximize the effectiveness of training hours by focusing on the content
 of the course rather than spending time troubleshooting installation snags that may arise along the way.
 
-### 🐳 Instructions to run the Docker image locally
+## 🐳 Instructions to run the Docker image locally
 To run the docker container, go through the following steps:
 1. Make sure that you have installed [Docker](https://www.docker.com) correctly for your platform.
 1. Pull the docker image:
@@ -26,7 +26,7 @@ To run the docker container, go through the following steps:
 1. Open up the browser on your host and connect to **`localhost:6080`** to get to the workspace desktop GUI.
 1. You can log out from the container shell by pressing **CTRL+D**.
 
-### ☁ Instructions to run the Docker image on the web
+## ☁ Instructions to run the Docker image on the web
 You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrastructure to run the docker image on the cloud:
 - Use your GitHub credentials to sign up for Gitpod. You will have [**50 hrs/month**](https://www.gitpod.io/pricing) free on public repositories.
 - Visit the [Gitpod Access Control](https://gitpod.io/access-control) and make sure that all GitHub options are ticked in.
