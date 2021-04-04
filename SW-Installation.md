@@ -33,6 +33,19 @@ Once done with the container, you have to:
     $ docker stop gitpod_container
     ```
 
+#### Trim the docker image
+If you changed the docker container and want to make those changes permanent, you need to:
+1. Log out from the container shell by pressing **CTRL+D**.
+1. Commit the changes to a new image:
+    ```console
+    $ docker commit gitpod_container new_image
+    ```
+1. Stop the container and launch it over:
+    ```console
+    $ docker stop gitpod_container
+    $ docker run -it -p 6080:6080 --user gitpod --name gitpod_container new_image
+    ```
+ 
 ## ☁ Instructions to run the Docker container on the web
 You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrastructure to run the docker image on the cloud:
 - Use your GitHub credentials to sign up for Gitpod. You will have [**50 hours/month**](https://www.gitpod.io/pricing) free on public repositories.
