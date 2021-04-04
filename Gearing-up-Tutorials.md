@@ -1,5 +1,15 @@
 To gear up in view of the training, you might want to explore the following tutorials:
-
-- [CMake](https://cgold.readthedocs.io/en/latest/overview.html).
-- [Yarp](http://www.yarp.it/tutorials.html) along with [example code](https://github.com/robotology/yarp/tree/master/example).
-- [iCub](http://www.icub.org/doc/icub-main/icub_tutorials.html).
+- [Ubuntu: Master the command line](http://ryanstutorials.net/linuxtutorial/commandline.php)
+- [CMake](https://cgold.readthedocs.io/en/latest/overview.html)
+- [CMake Hello World](https://coderefinery.github.io/cmake/03-hello-world-cmake)
+- [Tutorials on C++ I](http://www.cplusplus.com/doc/tutorial)
+- [Tutorials on C++ II](https://www.learn-cpp.org)
+- [C++ Building System](https://github.com/green7ea/cpp-compilation)
+- [Guidelines to maintain better code](https://bettercodehub.com)
+- [Learning Git](http://learngitbranching.js.org)
+- [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
+- [Interactive Git Cheat Sheet](http://ndpsoftware.com/git-cheatsheet.html)
+- [The complete guide to Git](https://git-scm.com/doc)
+- [Hello World in GitHub](https://guides.github.com/activities/hello-world)
+- [Git and GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources)
+- [GitHub Learning Lab](https://lab.github.com)
