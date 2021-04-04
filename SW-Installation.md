@@ -53,7 +53,7 @@ $ docker container ls -a
 
 #### ⚙ Trim the docker image
 If you changed the docker container and want to make those changes permanent, you need to:
-1. Log out from the container shell by pressing **CTRL+D**.
+1. [Stop the container](#-stop-the-container).
 1. Commit the changes to a new image:
     ```console
     $ docker commit <container_name> <image_name>
