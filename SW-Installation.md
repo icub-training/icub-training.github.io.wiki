@@ -52,7 +52,7 @@ $ docker container ls -a
 ```
 
 #### ⚙ Trim the docker image
-If you changed the docker container and want to make those changes permanent, you need to:
+If you changed the docker container and want to make those changes permanent (e.g. for storing your Git credentials), you need to:
 1. [Stop the container](#-stop-the-container).
 1. Commit the changes to a new image:
     ```console
