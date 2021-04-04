@@ -25,26 +25,26 @@ To run the docker container, go through the following steps:
     ```
 1. Open up the browser on your host and connect to **`localhost:6080`** to get to the workspace desktop GUI.
 
-#### Stop the container
+#### ⚙ Stop the container
 Once done with the container, you have to:
 1. Log out from the container shell by pressing **CTRL+D**.
 1. Stop the container:
     ```console
-    $ docker stop gitpod_container
+    $ docker stop <container_name>
     ```
 
-#### Remove a stopped container
+#### ⚙ Remove a stopped container
 1. Remove the container:
     ```console
-    $ docker container rm gitpod_container
+    $ docker container rm <container_name>
     ```
 
-#### Trim the docker image
+#### ⚙ Trim the docker image
 If you changed the docker container and want to make those changes permanent, you need to:
 1. Log out from the container shell by pressing **CTRL+D**.
 1. Commit the changes to a new image:
     ```console
-    $ docker commit gitpod_container new_image
+    $ docker commit <container_name> <image_name>
     ```
  
 ## ☁ Instructions to run the Docker container on the web
