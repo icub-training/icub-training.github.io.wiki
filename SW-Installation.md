@@ -26,18 +26,31 @@ To run the docker container, go through the following steps:
 1. Open up the browser on your host and connect to **`localhost:6080`** to get to the workspace desktop GUI.
 
 #### ⚙ Stop the container
-Once done with the container, you have to:
-1. Log out from the container shell by pressing **CTRL+D**.
-1. Stop the container:
-    ```console
-    $ docker stop <container_name>
-    ```
+Once done with the container, you can stop it in two different ways:
+- Log out from the container shell by pressing **CTRL+D**.
+- Stop the container:
+   ```console
+   $ docker stop <container_name>
+   ```
+
+#### ⚙ Restart the container
+- Restart the container:
+   ```console
+   $ docker start <container_name>
+   $ docker attach <container_name>
+   ```
 
 #### ⚙ Remove a stopped container
-1. Remove the container:
-    ```console
-    $ docker container rm <container_name>
-    ```
+- Remove the container:
+   ```console
+   $ docker container rm <container_name>
+   ```
+
+#### ⚙ List containers
+- List the containers status:
+   ```console
+   $ docker container ls -a
+   ```
 
 #### ⚙ Trim the docker image
 If you changed the docker container and want to make those changes permanent, you need to:
