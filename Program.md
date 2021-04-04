@@ -9,7 +9,7 @@
 - 🔨 [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
 - 🔨 [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
 - 🔨 [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
-- 🎖 [`assignment_yarp-find-rgb`](https://github.com/vvv-school/assignment_yarp-find-rgb)
+- 🎖 [`assignment_yarp-find-rgb`](https://github.com/vvv-school/assignment_yarp-find-rgb/generate)
 
 ---
 
@@ -27,7 +27,7 @@
 - 🔨 [`tutorial_cartesian-interface`](https://github.com/vvv-school/cartesian-interface)
 - 🔨 [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
 - 🎖 [`assignment_make-it-roll`](https://github.com/vvv-school/assignment_make-it-roll/generate)
-- 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob)
+- 🔨 [`icub-gazebo-grasping-sandbox`](https://github.com/robotology/icub-gazebo-grasping-sandbox)
 
 ---
 
@@ -38,3 +38,4 @@
 | 4 hrs | Robot vision w/ tutorials | [@vtikha](https://github.com/vtikha) |
 
 - 📖 [Motor Vision](../blob/master/material/slides/robotVision.pdf)
+- 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob/generate)
