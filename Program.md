@@ -2,13 +2,7 @@
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
-| 09:00-10:30 | Welcome, troubleshooting installation | [@icub-training/instructors](https://github.com/orgs/icub-training/teams/instructors) |
-| 10:30-11:00 | ☕️ Coffe break | |
-| 11:00-12:30 | YARP: pumbling, HW abstraction w/ tutorials | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
-| 12:30-14:00 | 🍝 Lunch | |
-| 14:00-16:00 | YARP: application development w/ tutorials | [@drdanz](https://github.com/drdanz) [@aerydna](https://github.com/aerydna) |
-| 16:00-16:30 | ☕️ Coffe break | |
-| 16:30-18:00 | YARP: assignments | [@aerydna](https://github.com/aerydna) |
+| 4 hrs | YARP w/ tutorials | [@traversaro](https://github.com/traversaro) |
 
 - 📖 [Introduction to YARP](../blob/master/material/slides/yarp.pdf)
 - 🔨 [`tutorial_yarp-basics`](https://github.com/vvv-school/tutorial_yarp-basics)
@@ -23,20 +17,17 @@
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
-| 09:00-10:30 | Joint control w/ tutorials | [@pattacini](https://github.com/pattacini) |
-| 10:30-11:00 | ☕️ Coffe break | |
-| 11:00-12:30 | Cartesian control w/ tutorials & assignments | [@pattacini](https://github.com/pattacini) |
-| 12:30-14:00 | 🍝 Lunch | |
+| 1.5 hrs | Joint control w/ tutorials | [@pattacini](https://github.com/pattacini) |
+| 15 mins | ☕️ Coffe break | |
+| 2 hrs | Cartesian control w/ tutorials | [@pattacini](https://github.com/pattacini) |
+| 15 mins | Wrap-up | [@pattacini](https://github.com/pattacini) |
 | 14:00-16:00 | Robot vision w/ tutorials & assignments | [@vtikha](https://github.com/vtikha) |
-| 16:00-16:30 | ☕️ Coffe break | |
-| 16:30-18:00 | Ecosystem & robot setup | [@pattacini](https://github.com/pattacini) [@julijenv](https://github.com/orgs/icub-training/people/julijenv) |
 
 - 📖 [Motor Control](../blob/master/material/slides/motor-control.pdf)
-- 📖 [Motor Vision](../blob/master/material/slides/robotVision.pdf)
 - 🔨 [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
 - 🔨 [`tutorial_cartesian-interface`](https://github.com/vvv-school/cartesian-interface)
 - 🔨 [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
-- 🎖 [`assignment_make-it-roll`](https://github.com/vvv-school/assignment_make-it-roll)
+- 🎖 [`assignment_make-it-roll`](https://github.com/vvv-school/assignment_make-it-roll/generate)
 - 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob)
 
 ---
@@ -45,10 +36,6 @@
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
-| 09:00-10:30 | Demo showcase: object detection & recognition | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
-| 10:30-11:00 | ☕️ Coffe break | |
-| 11:00-12:30 | Demo showcase: pose estimation | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
-| 12:30-14:00 | 🍝 Lunch | |
-| 14:00-16:00 | Demo showcase: stt/tts and facial recognition | [@vtikha](https://github.com/vtikha) |
-| 16:00-16:30 | ☕️ Coffe break | |
-| 16:30-18:00 | Robot scripting | [@vtikha](https://github.com/vtikha) |
+| 4 hrs | Robot vision w/ tutorials | [@vtikha](https://github.com/vtikha) |
+
+- 📖 [Motor Vision](../blob/master/material/slides/robotVision.pdf)
