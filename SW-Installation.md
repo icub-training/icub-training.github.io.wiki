@@ -1,4 +1,4 @@
-## Introduction
+## ℹ Introduction
 Official guidelines for installing the software on different platforms can be browsed on our online [🌐 manual](https://icub-tech-iit.github.io/documentation/sw_installation).
 
 ⚠ However, we warmly recommend that you proceed with installing the [**docker image**](#-instructions-to-run-the-docker-image)
@@ -33,6 +33,6 @@ You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrast
 - Install the [Gitpod browser extension](https://www.gitpod.io/docs/browser-extension/#browser-extension).
 - Learn how to deal with [YARP-enabled Gitpod workspaces](https://github.com/robotology/community/discussions/459).
 
-## Problems?
-🤔 Should you experience any problem, don't hesitate to contact us by posting to our
+## 🤔 Problems?
+Should you experience any problem, don't hesitate to contact us by posting to our
 [👋 **Q&A** system](https://github.com/icub-training/icub-training.github.io/issues).
