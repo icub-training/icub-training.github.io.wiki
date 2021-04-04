@@ -7,6 +7,8 @@ we provide for the training (see below).
 This is methodologically relevant as we aim to maximize the effectiveness of training hours by focusing on the content
 of the course rather than spending time troubleshooting installation snags that may arise along the way.
 
+At any rate, you can inspect the [docker recipe](../../blob/master/dockerfiles/Dockerfile) to get an idea of the installation steps.
+
 ## 🐳 Instructions to run the Docker container locally
 To run the docker container, go through the following steps:
 1. Make sure that you have installed [Docker](https://www.docker.com) correctly for your platform.
