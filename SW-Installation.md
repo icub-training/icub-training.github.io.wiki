@@ -34,23 +34,20 @@ Once done with the container, you can stop it in two different ways:
    ```
 
 #### ⚙ Restart the container
-- Restart the container:
-   ```console
-   $ docker start <container_name>
-   $ docker attach <container_name>
-   ```
+```console
+$ docker start <container_name>
+$ docker attach <container_name>
+```
 
 #### ⚙ Remove a stopped container
-- Remove the container:
-   ```console
-   $ docker container rm <container_name>
-   ```
+```console
+$ docker container rm <container_name>
+```
 
 #### ⚙ List containers
-- List the containers status:
-   ```console
-   $ docker container ls -a
-   ```
+```console
+$ docker container ls -a
+```
 
 #### ⚙ Trim the docker image
 If you changed the docker container and want to make those changes permanent, you need to:
