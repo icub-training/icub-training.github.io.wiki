@@ -11,15 +11,15 @@ of the course rather than spending time troubleshooting installation snags that 
 To run the docker container, go through the following steps:
 1. Make sure that you have installed [Docker](https://www.docker.com) correctly for your platform.
 1. Pull the docker image:
-    ```sh
+    ```console
     $ docker pull ghcr.io/vvv-school/gitpod:latest
     ```
 1. Launch the container:
-    ```sh
+    ```console
     $ docker run -it --rm -p 6080:6080 --user gitpod ghcr.io/vvv-school/gitpod:latest
     ```
 1. From within the container shell, launch the following scripts:
-    ```sh
+    ```console
     $ init-icubcontrib-local.sh
     $ start-vnc-session-local.sh
     ```
