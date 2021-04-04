@@ -67,6 +67,17 @@ You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrast
 - Install the [Gitpod browser extension](https://www.gitpod.io/docs/browser-extension/#browser-extension).
 - Learn how to deal with [YARP-enabled Gitpod workspaces](https://github.com/robotology/community/discussions/459).
 
+## ✔ Check your installation
+Test whether the following tutorial runs as expected:
+```sh
+$ git clone https://github.com/vvv-school/tutorial_cartesian-interface.git
+$ cd tutorial_cartesian-interface/smoke-test
+$ ./test.sh
+```
+You should get the outcome below 🎉
+
+![animation](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/assets/output.gif)
+
 ## 🤔 Problems?
 Should you experience any problem, don't hesitate to contact us by posting to our
 [👋 **Q&A** system](https://github.com/icub-training/icub-training.github.io/issues).
