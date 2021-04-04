@@ -2,7 +2,8 @@
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :--- | :--- | :--- |
-| 4 hrs | YARP w/ tutorials | [@traversaro](https://github.com/traversaro) |
+| 3.75 hrs | YARP w/ tutorials | [@traversaro](https://github.com/traversaro) |
+| 15 mins | Wrap-up | [@traversaro](https://github.com/traversaro) |
 
 - 📖 [Introduction to YARP](../blob/master/material/slides/yarp.pdf)
 - 🔨 [`tutorial_yarp-basics`](https://github.com/vvv-school/tutorial_yarp-basics)
@@ -35,7 +36,8 @@
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :--- | :--- | :--- |
-| 4 hrs | Robot vision w/ tutorials | [@vtikha](https://github.com/vtikha) |
+| 3.75 hrs | Robot vision w/ tutorials | [@vtikha](https://github.com/vtikha) |
+| 15 mins | Wrap-up | [@vtikha](https://github.com/vtikha) |
 
 - 📖 [Motor Vision](../blob/master/material/slides/robotVision.pdf)
 - 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob/generate)
