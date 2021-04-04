@@ -1,4 +1,4 @@
-### [Home Page](Home)
+### 🏠 [Home Page](Home)
 
 ### Instructions
 - 💻 [**SW Installation**](SW-Installation)
