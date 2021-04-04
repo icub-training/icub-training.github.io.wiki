@@ -1,5 +1,5 @@
 ### Instructions
-- 💻 [**Installation**](Installation)
+- 💻 [**SW Installation**](SW-Installation)
 - 📚 [**Gearing up Tutorials**](Gearing-up-Tutorials)
 
 ### Program & material
