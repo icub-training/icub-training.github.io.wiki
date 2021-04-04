@@ -1,4 +1,4 @@
-### 📆 Day 1
+### 📅 Day 1
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
@@ -19,7 +19,7 @@
 
 ---
 
-### 📆 Day 2
+### 📅 Day 2
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
@@ -41,7 +41,7 @@
 
 ---
 
-### 📆 Day 3
+### 📅 Day 3
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
@@ -52,36 +52,3 @@
 | 14:00-16:00 | Demo showcase: stt/tts and facial recognition | [@vtikha](https://github.com/vtikha) |
 | 16:00-16:30 | ☕️ Coffe break | |
 | 16:30-18:00 | Robot scripting | [@vtikha](https://github.com/vtikha) |
-
----
-
-### 📆 Day 4
-
-| 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
-| :---: | :--- | :--- |
-| 09:00-10:30 | Robot HW description | [@randaz81](https://github.com/randaz81) [@julijenv](https://github.com/orgs/icub-training/people/julijenv) |
-| 10:30-11:00 | ☕️ Coffe break | |
-| 11:00-12:30 | Robot low-level infrastructure | [@randaz81](https://github.com/randaz81) |
-| 12:30-14:00 | 🍝 Lunch | |
-| 14:00-16:00 | Robot dynamics w/ tutorials | [@gabrielenava](https://github.com/gabrielenava) [@S-Dafarra](https://github.com/S-Dafarra) |
-| 16:00-16:30 | ☕️ Coffe break | |
-| 16:30-18:00 | Robot dynamics w/ tutorials | [@gabrielenava](https://github.com/gabrielenava) [@S-Dafarra](https://github.com/S-Dafarra) |
-
-- 📖 [iCub HW & FW](../blob/master/material/slides/hardware-firmware.pdf)
-- 📖 [Robot Dynamics for Whole Body Control](../blob/master/material/slides/fromRigidBody2FloatingBaseDyn.pdf)
-- 📖 [Free Floating Dynamics Library](../blob/master/material/slides/idyntree.pdf)
-- 🔨 [`tutorial_impedance-control`](https://github.com/vvv-school/tutorial_impedance-control)
-
----
-
-### 📆 Day 5
-
-| 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
-| :---: | :--- | :--- |
-| 09:00-10:30 | Development for SPIEF 2019 and/or AOB | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
-| 10:30-11:00 | ☕️ Coffe break | |
-| 11:00-12:30 | Development for SPIEF 2019 and/or AOB| [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
-| 12:30-14:00 | 🍝 Lunch | |
-| 14:00-16:00 | Development for SPIEF 2019 and/or AOB | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
-| 16:00-16:30 | ☕️ Coffe break | |
-| 16:30-18:00 | Development for SPIEF 2019 and/or AOB | [@pattacini](https://github.com/pattacini) [@vtikha](https://github.com/vtikha) |
