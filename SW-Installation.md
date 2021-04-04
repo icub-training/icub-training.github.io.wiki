@@ -28,7 +28,7 @@ To run the docker container, go through the following steps:
 
 ## ☁ Instructions to run the Docker image on the web
 You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrastructure to run the docker image on the cloud:
-- Use your GitHub credentials to sign up for Gitpod. You will have [**50 hrs/month**](https://www.gitpod.io/pricing) free on public repositories.
+- Use your GitHub credentials to sign up for Gitpod. You will have [**50 hours/month**](https://www.gitpod.io/pricing) free on public repositories.
 - Visit the [Gitpod Access Control](https://gitpod.io/access-control) and make sure that all GitHub options are ticked in.
 - Install the [Gitpod browser extension](https://www.gitpod.io/docs/browser-extension/#browser-extension).
 - Learn how to deal with [YARP-enabled Gitpod workspaces](https://github.com/robotology/community/discussions/459).
