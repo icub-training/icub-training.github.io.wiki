@@ -16,7 +16,7 @@ To run the docker container, go through the following steps:
     ```console
     $ docker pull ghcr.io/icub-training/sandbox:<release>
     ```
-    where `release` can be retrieved among those available at [sandbox page](https://github.com/orgs/icub-training/packages/container/package/sandbox).
+    where `release` can be retrieved among those available at the [sandbox page](https://github.com/orgs/icub-training/packages/container/package/sandbox).
 1. Launch the container:
     ```console
     $ docker run -it -p 6080:6080 --name <container_name> ghcr.io/icub-training/sandbox:<release>
