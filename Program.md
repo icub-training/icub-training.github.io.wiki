@@ -21,7 +21,6 @@
 | 15 mins | ☕️ Coffe break | |
 | 2 hrs | Cartesian control w/ tutorials | [@pattacini](https://github.com/pattacini) |
 | 15 mins | Wrap-up | [@pattacini](https://github.com/pattacini) |
-| 14:00-16:00 | Robot vision w/ tutorials & assignments | [@vtikha](https://github.com/vtikha) |
 
 - 📖 [Motor Control](../blob/master/material/slides/motor-control.pdf)
 - 🔨 [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
