@@ -23,7 +23,7 @@
 | 2 hrs | Cartesian control w/ tutorials | [@pattacini](https://github.com/pattacini) |
 | 15 mins | Wrap-up | [@pattacini](https://github.com/pattacini) |
 
-- 📖 [Motor Control](../blob/master/material/slides/motor-control.pdf)
+- 📖 [Robot Control](../blob/master/material/slides/motor-control.pdf)
 - 🔨 [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
 - 🔨 [`tutorial_cartesian-interface`](https://github.com/vvv-school/cartesian-interface)
 - 🔨 [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
@@ -39,5 +39,5 @@
 | 3.75 hrs | Robot vision w/ tutorials | [@vtikha](https://github.com/vtikha) |
 | 15 mins | Wrap-up | [@vtikha](https://github.com/vtikha) |
 
-- 📖 [Motor Vision](../blob/master/material/slides/robotVision.pdf)
+- 📖 [Robot Vision](../blob/master/material/slides/robotVision.pdf)
 - 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob/generate)
