@@ -2,7 +2,7 @@
 
 ### Prerequisites
 Participants are required to:
-- 💻 bring/use their **own laptop**
+- 💻 use their **own laptop**
 - 🎓 have a basic knowledge of **C++** and **Git**
 - 📦 **install** the intended software beforehand
 - 📝 sign up for **GitHub**
