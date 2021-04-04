@@ -29,8 +29,8 @@ To run the docker container, go through the following steps:
 
 #### ⚙ Stop the container
 Once done with the container, you can stop it in two different ways:
-- Log out from the container shell by pressing **CTRL+D**.
-- Stop the container:
+- Log out from the container shell straight away by pressing **CTRL+D**.
+- Resorting to the docker command:
    ```console
    $ docker stop <container_name>
    ```
