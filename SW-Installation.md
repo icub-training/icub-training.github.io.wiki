@@ -16,7 +16,7 @@ To run the docker container, go through the following steps:
     ```
 1. Launch the container:
     ```console
-    $ docker run -it -p 6080:6080 --user gitpod --name gitpod_container ghcr.io/vvv-school/gitpod:latest
+    $ docker run -it -p 6080:6080 --user gitpod --name <container_name> ghcr.io/vvv-school/gitpod:latest
     ```
 1. From within the container shell, launch the following scripts:
     ```console
