@@ -16,7 +16,7 @@ To run the docker container, go through the following steps:
     ```
 1. Launch the container:
     ```console
-    $ docker run -it --rm -p 6080:6080 --user gitpod ghcr.io/vvv-school/gitpod:latest
+    $ docker run -it -p 6080:6080 --user gitpod --name gitpod_container ghcr.io/vvv-school/gitpod:latest
     ```
 1. From within the container shell, launch the following scripts:
     ```console
@@ -25,6 +25,10 @@ To run the docker container, go through the following steps:
     ```
 1. Open up the browser on your host and connect to **`localhost:6080`** to get to the workspace desktop GUI.
 1. You can log out from the container shell by pressing **CTRL+D**.
+1. Stop the container:
+    ```console
+    $ docker stop gitpod_container
+    ```
 
 ## ☁ Instructions to run the Docker image on the web
 You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrastructure to run the docker image on the cloud:
