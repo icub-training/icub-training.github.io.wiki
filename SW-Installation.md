@@ -12,15 +12,15 @@ To run the docker container, go through the following steps:
 1. Make sure that you have installed [Docker](https://www.docker.com) correctly for your platform.
 1. Pull the docker image:
     ```console
-    $ docker pull ghcr.io/vvv-school/gitpod:latest
+    $ docker pull ghcr.io/icub-training/icub-training-sandbox:<release>
     ```
+    where `release` can be retrieved among those available at [sandbox page](https://github.com/orgs/icub-training/packages/container/package/icub-training-sandbox).
 1. Launch the container:
     ```console
-    $ docker run -it -p 6080:6080 --user gitpod --name <container_name> ghcr.io/vvv-school/gitpod:latest
+    $ docker run -it -p 6080:6080 --name <container_name> ghcr.io/icub-training/icub-training-sandbox:<release>
     ```
 1. From within the container shell, launch the following scripts:
     ```console
-    $ init-icubcontrib-local.sh
     $ start-vnc-session-local.sh
     ```
 1. Open up the browser on your host and connect to **`localhost:6080`** to get to the workspace desktop GUI.
