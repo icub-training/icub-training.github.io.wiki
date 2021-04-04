@@ -1,7 +1,7 @@
 ### 📅 Day 1
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
-| :---: | :--- | :--- |
+| :--- | :--- | :--- |
 | 4 hrs | YARP w/ tutorials | [@traversaro](https://github.com/traversaro) |
 
 - 📖 [Introduction to YARP](../blob/master/material/slides/yarp.pdf)
@@ -16,7 +16,7 @@
 ### 📅 Day 2
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
-| :---: | :--- | :--- |
+| :--- | :--- | :--- |
 | 1.5 hrs | Joint control w/ tutorials | [@pattacini](https://github.com/pattacini) |
 | 15 mins | ☕️ Coffe break | |
 | 2 hrs | Cartesian control w/ tutorials | [@pattacini](https://github.com/pattacini) |
@@ -35,7 +35,7 @@
 ### 📅 Day 3
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
-| :---: | :--- | :--- |
+| :--- | :--- | :--- |
 | 4 hrs | Robot vision w/ tutorials | [@vtikha](https://github.com/vtikha) |
 
 - 📖 [Motor Vision](../blob/master/material/slides/robotVision.pdf)
