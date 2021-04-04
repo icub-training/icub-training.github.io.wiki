@@ -23,7 +23,7 @@ To run the docker container, go through the following steps:
     ```
 1. From within the container shell, launch the following scripts:
     ```console
-    $ start-vnc-session-local.sh
+    $ start-vnc-session.sh
     ```
 1. Open up the browser on your host and connect to **`localhost:6080`** to get to the workspace desktop GUI.
 
