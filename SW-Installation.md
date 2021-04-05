@@ -55,7 +55,7 @@ $ docker container ls -a
 ```
 
 #### ⚙ Trim the docker image
-To permanently apply to a new image the changes you made to the docker container (e.g. for retaining your Git credentials), you need to:
+To permanently apply to a new image the changes you made to the docker container, you need to:
 1. [Stop the container](#-stop-the-container).
 1. Commit the changes to a new image:
     ```console
