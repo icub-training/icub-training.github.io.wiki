@@ -1,3 +1,6 @@
+🚧 Under construction 🚧
+========================
+
 ### 📅 Day 1
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
