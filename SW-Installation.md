@@ -1,7 +1,7 @@
 ## ℹ Introduction
 Official guidelines for installing the software on different platforms can be browsed on our online [🌐 manual](https://icub-tech-iit.github.io/documentation/sw_installation).
 
-⚠ However, we warmly recommend that you proceed with installing the [**docker image**](#-instructions-to-run-the-docker-image)
+⚠ However, we warmly recommend that you proceed with installing the [**docker image**](#-instructions-to-run-the-docker-container-locally)
 we provide for the training (see below).
 
 This is methodologically relevant as we aim to maximize the effectiveness of training hours by focusing on the content
