@@ -28,7 +28,7 @@ To run the docker container, go through the following steps:
 1. Open up the browser on your host and connect to **`localhost:6080`** to get to the workspace desktop GUI.
     | You should get the outcome below 🎉 |
     | :---: |
-    | <img src="../blob/master/assets/docker-desktop-gui.png" width=300> |
+    | <img src="../blob/master/assets/docker-desktop-gui.png" width="300" height="-1"> |
 
 #### ⚙ Stop the container
 Once done with the container, you can stop it in two different ways:
