@@ -31,7 +31,7 @@
 - 🔨 [`tutorial_cartesian-interface`](https://github.com/vvv-school/cartesian-interface)
 - 🔨 [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
 
-To try out:
+To try out yourself:
 - 🎖 [`assignment_make-it-roll`](https://github.com/vvv-school/assignment_make-it-roll/generate)
 - 🎖 [`assignment_grasp-it`](https://github.com/vvv-school/assignment_grasp-it/generate)
 - 💫 [`icub-gazebo-grasping-sandbox`](https://github.com/robotology/icub-gazebo-grasping-sandbox)
