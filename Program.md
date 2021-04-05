@@ -1,4 +1,4 @@
-🚧 To be finalized 🚧
+🚧 To Be Finalized 🚧
 ======================
 
 ### 📅 Day 1
