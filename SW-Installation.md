@@ -16,7 +16,7 @@ To run the docker container, go through the following steps:
     ```console
     $ docker pull ghcr.io/icub-training/sandbox:latest
     ```
-    Instead of `latest`, you may want to pull older tags available at the [sandbox versions page](https://github.com/orgs/icub-training/packages/container/sandbox/versions).
+    Tags older than `latest` are available at the [sandbox versions page](https://github.com/orgs/icub-training/packages/container/sandbox/versions).
 1. Launch the container:
     ```console
     $ docker run -it -p 6080:6080 --name <container_name> ghcr.io/icub-training/sandbox:latest
