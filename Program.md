@@ -1,5 +1,5 @@
-🚧 Under construction 🚧
-========================
+🚧 To be finalized 🚧
+======================
 
 ### 📅 Day 1
 
