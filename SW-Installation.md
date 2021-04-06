@@ -21,7 +21,7 @@ To run the docker container, go through the following steps:
     ```console
     $ docker run -it -p 6080:6080 --name <container_name> ghcr.io/icub-training/sandbox:latest
     ```
-    where `<container_name>` is an optional placeholder that the user can specify to ease the later identification of the container.
+    where `<container_name>` is an optional id that the user can specify to ease the later identification of the container.
 1. From within the container shell, launch the following scripts:
     ```console
     $ start-vnc-session.sh
