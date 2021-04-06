@@ -62,13 +62,6 @@ To permanently apply to a new image the changes you made to the docker container
     $ docker commit <container_name> <image_name>
     ```
  
-## ☁ Instructions to run the Docker container on the web
-You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrastructure to run the docker image on the cloud:
-- Use your GitHub credentials to sign up for Gitpod. You will have [**50 hours/month**](https://www.gitpod.io/pricing) free on public repositories.
-- Visit the [Gitpod Access Control](https://gitpod.io/access-control) and make sure that all GitHub options are ticked in.
-- Install the [Gitpod browser extension](https://www.gitpod.io/docs/browser-extension/#browser-extension).
-- Learn how to deal with [YARP-enabled Gitpod workspaces](https://github.com/robotology/community/discussions/459).
-
 ## ✔ Check your installation
 Test whether the following tutorial runs as expected:
 ```sh
@@ -79,6 +72,13 @@ $ ./test.sh
 | You should get the outcome below 🎉 |
 | :---: |
 | ![](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/assets/output.gif) |
+
+## ☁ Instructions to run the Docker container on the web
+You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrastructure to run the docker image on the cloud:
+- Use your GitHub credentials to sign up for Gitpod. You will have [**50 hours/month**](https://www.gitpod.io/pricing) free on public repositories.
+- Visit the [Gitpod Access Control](https://gitpod.io/access-control) and make sure that all GitHub options are ticked in.
+- Install the [Gitpod browser extension](https://www.gitpod.io/docs/browser-extension/#browser-extension).
+- Learn how to deal with [YARP-enabled Gitpod workspaces](https://github.com/robotology/community/discussions/459).
 
 ## 🤔 Problems?
 Should you experience any problem, don't hesitate to contact us by posting to our
