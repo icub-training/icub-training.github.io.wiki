@@ -72,7 +72,9 @@ Test whether the following tutorial runs as expected.
     $ cd tutorial_cartesian-interface/smoke-test
     $ ./test.sh
     ```
-    Copy'n'paste does not work from the host to the docker desktop GUI. To get around this, simply browse this web page from within the docker desktop straight away: this time, copy'n'paste will work!
+    ⚠ Copy'n'paste does not work from the host to the docker desktop GUI.
+    To get around this, simply browse this web page from within the docker desktop straight away: this time, copy'n'paste will work!
+
 | You should get the outcome below 🎉 |
 | :---: |
 | ![](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/assets/output.gif) |
