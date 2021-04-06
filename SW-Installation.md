@@ -11,7 +11,7 @@ At any rate, you can inspect the [docker recipe](../blob/master/dockerfiles/Dock
 
 ## 🐳 Instructions to run the Docker container locally
 To run the docker container, go through the following steps:
-1. Make sure that you have installed [Docker](https://www.docker.com) correctly for your platform.
+1. Make sure that you have installed [Docker](https://docs.docker.com/get-docker) correctly for your platform.
 1. Pull the docker image:
     ```console
     $ docker pull ghcr.io/icub-training/sandbox:latest
