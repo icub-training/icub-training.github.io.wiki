@@ -64,12 +64,15 @@ To permanently apply to a new image the changes you made to the docker container
     ```
  
 ## ✔ Check your installation
-Test whether the following tutorial runs as expected:
-```sh
-$ git clone https://github.com/vvv-school/tutorial_cartesian-interface.git
-$ cd tutorial_cartesian-interface/smoke-test
-$ ./test.sh
-```
+Test whether the following tutorial runs as expected.
+1. From the docker desktop GUI, open up a shell.
+1. Within the shell terminal, type in the following:
+    ```sh
+    $ git clone https://github.com/vvv-school/tutorial_cartesian-interface.git
+    $ cd tutorial_cartesian-interface/smoke-test
+    $ ./test.sh
+    ```
+    Copy'n'paste does not work from the host to the docker desktop GUI. To get around this, simply browse this web page from within the docker desktop straight away: this time, copy'n'paste will work!
 | You should get the outcome below 🎉 |
 | :---: |
 | ![](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/assets/output.gif) |
