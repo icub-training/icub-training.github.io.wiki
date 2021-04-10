@@ -84,7 +84,7 @@ You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrast
 - Use your GitHub credentials to sign up for Gitpod. You will have [**50 hours/month**](https://www.gitpod.io/pricing) free on public repositories.
 - Visit the [Gitpod Integrations](https://gitpod.io/integrations) and make sure that all GitHub options are ticked in.
 - Install the [Gitpod browser extension](https://www.gitpod.io/docs/browser-extension/#browser-extension).
-- Learn how to deal with [YARP-enabled Gitpod workspaces](https://github.com/robotology/community/discussions/459).
+- Learn how to deal with our [Gitpod-enabled repositories](https://github.com/robotology/community/discussions/459).
 
 ## 🤔 Problems?
 Should you experience any problem, don't hesitate to contact us by posting to our
