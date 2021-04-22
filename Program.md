@@ -44,8 +44,8 @@ Try out yourself:
 | :--- | :--- | :--- |
 | 1.50 hrs | Robot vision w/ tutorials | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
 | 15 mins | ☕️ Coffe break | |
-| 2 hrs | Robot vision assignment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
-| 15 mins | Wrap-up | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco)|
+| 1.75 hrs | Robot vision assignment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
+| 30 mins | Wrap-up - robot-bazaar & deployment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco)|
 
 - 📖 [Robot Vision](../blob/master/material/slides/robotVision.pdf)
 - 🔨 [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally)
