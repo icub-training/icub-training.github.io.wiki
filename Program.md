@@ -48,4 +48,6 @@ Try out yourself:
 | 15 mins | Wrap-up | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco)|
 
 - 📖 [Robot Vision](../blob/master/material/slides/robotVision.pdf)
+- 🔨 [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally)
+- 🔨 [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv)
 - 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob/generate)
