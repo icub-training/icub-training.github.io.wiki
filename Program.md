@@ -1,7 +1,7 @@
 ### 📅 Day 1
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1.5 hr | YARP basics: <ul> <li>YARP ports</li> <li>tutorials</li> </ul> | [@traversaro](https://github.com/traversaro) |
 | 20 min | ⏸ break | |
 | 1.5 hr | Advanced YARP: <ul> <li>YARP manager</li> <li>YARP RF Modules</li> <li>YARP devices</li> <li>tutorials</li> </ul> | [@traversaro](https://github.com/traversaro) |
@@ -22,7 +22,7 @@ Try out yourself:
 ### 📅 Day 2
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1 hr | Joint control w/ tutorial | [@pattacini](https://github.com/pattacini) |
 | 10 min | ⏸ break | |
 | 1 hr | Cartesian control w/ tutorial | [@pattacini](https://github.com/pattacini) |
@@ -45,7 +45,7 @@ Try out yourself:
 ### 📅 Day 3
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | 1.5 hr | Robot vision w/ tutorials | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
 | 15 min | ⏸ break | |
 | 1.75 hr | Robot vision assignment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
