@@ -28,7 +28,7 @@ Try out yourself:
 | 1 hr | Cartesian control w/ tutorial | [@pattacini](https://github.com/pattacini) |
 | 20 min | ⏸ break | |
 | 1 hr | Gaze control w/ tutorial | [@pattacini](https://github.com/pattacini) |
-| 30 min | Wrap-up: Robotology community & how to follow up | [@pattacini](https://github.com/pattacini) |
+| 30 min | Wrap-up: <ul> <li>robotology community</li> <li>how to follow up</li> </ul> | [@pattacini](https://github.com/pattacini) |
 
 - 📖 [Robot Control](../blob/master/material/slides/motor-control.pdf)
 - 🔨 [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
@@ -49,7 +49,7 @@ Try out yourself:
 | 1.5 hr | Robot vision w/ tutorials | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
 | 15 min | ⏸ break | |
 | 1.75 hr | Robot vision assignment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
-| 30 min | Wrap-up: robot-bazaar & deployment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco)|
+| 30 min | Wrap-up: <ul> <li>robot-bazaar</li> <li>apps deployment</li> </ul> | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco)|
 
 - 📖 [Robot Vision](../blob/master/material/slides/robotVision.pdf)
 - 🔨 [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally)
