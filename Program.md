@@ -2,9 +2,9 @@
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :--- | :--- | :--- |
-| 1.5 hr | YARP basics: YARP ports w/ tutorials | [@traversaro](https://github.com/traversaro) |
+| 1.5 hr | YARP basics: <ul> <li>YARP ports</li> <li>tutorials</li> </ul> | [@traversaro](https://github.com/traversaro) |
 | 20 min | ⏸ break | |
-| 1.5 hr | Advanced YARP: YARP manager, YARP RF Modules, YARP devices w/ tutorials | [@traversaro](https://github.com/traversaro) |
+| 1.5 hr | Advanced YARP: <ul> <li>YARP manager</li> <li>YARP RF Modules</li> <li>YARP devices</li> <li>tutorials</li> </ul> | [@traversaro](https://github.com/traversaro) |
 | 10 min | ⏸ break | |
 | 30 min | Wrap-up: how to contact the iCub team | [@traversaro](https://github.com/traversaro) |
 
