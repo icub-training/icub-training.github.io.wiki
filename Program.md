@@ -9,8 +9,8 @@
 | 30 min | Wrap-up: how to contact the iCub team | [@traversaro](https://github.com/traversaro) |
 
 - 📖 [Introduction to YARP](../blob/master/material/slides/yarp.pdf)
-- 🔨 [`tutorial_yarp-basics`](https://github.com/vvv-school/tutorial_yarp-basics)
 - 🔨 [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
+- 🔨 [`tutorial_yarp-basics`](https://github.com/vvv-school/tutorial_yarp-basics)
 - 🔨 [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
 - 🔨 [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
 
