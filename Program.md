@@ -26,7 +26,7 @@ Try out yourself:
 | 1 hr | Joint control w/ tutorial | [@pattacini](https://github.com/pattacini) |
 | 10 min | ⏸ break | |
 | 1 hr | Cartesian control w/ tutorial | [@pattacini](https://github.com/pattacini) |
-| 20 min | ☕️ Coffee break | |
+| 20 min | ⏸ break | |
 | 1 hr | Gaze control w/ tutorial | [@pattacini](https://github.com/pattacini) |
 | 30 min | Wrap-up: Robotology community & how to follow up | [@pattacini](https://github.com/pattacini) |
 
@@ -47,7 +47,7 @@ Try out yourself:
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :--- | :--- | :--- |
 | 1.5 hr | Robot vision w/ tutorials | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
-| 15 min | ☕️ Coffee break | |
+| 15 min | ⏸ break | |
 | 1.75 hr | Robot vision assignment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
 | 30 min | Wrap-up: robot-bazaar & deployment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco)|
 
