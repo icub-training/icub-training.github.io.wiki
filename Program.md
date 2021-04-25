@@ -10,6 +10,8 @@
 - 🔨 [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
 - 🔨 [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
 - 🔨 [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
+
+Try out yourself:
 - 🎖 [`assignment_yarp-find-rgb`](https://github.com/vvv-school/assignment_yarp-find-rgb/generate)
 
 ---
