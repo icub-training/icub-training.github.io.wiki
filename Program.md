@@ -2,13 +2,16 @@
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :--- | :--- | :--- |
-| 3.75 hr | YARP w/ tutorials | [@traversaro](https://github.com/traversaro) |
-| 15 min | Wrap-up | [@traversaro](https://github.com/traversaro) |
+| 1.5 hr | YARP basics: YARP ports w/ tutorials | [@traversaro](https://github.com/traversaro) |
+| 20 min | ⏸ break | |
+| 1.5 hr | Advanced YARP: YARP manager, YARP RF Modules, YARP devices w/ tutorials | [@traversaro](https://github.com/traversaro) |
+| 10 min | ⏸ break | |
+| 30 min | Wrap-up - How to contact the iCub team | [@traversaro](https://github.com/traversaro) |
 
 - 📖 [Introduction to YARP](../blob/master/material/slides/yarp.pdf)
 - 🔨 [`tutorial_yarp-basics`](https://github.com/vvv-school/tutorial_yarp-basics)
-- 🔨 [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
 - 🔨 [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
+- 🔨 [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
 - 🔨 [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
 
 Try out yourself:
