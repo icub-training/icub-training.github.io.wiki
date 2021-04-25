@@ -1,6 +1,3 @@
-🚧 To Be Finalized 🚧
-======================
-
 ### 📅 Day 1
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
