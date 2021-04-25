@@ -63,6 +63,11 @@ To permanently apply to a new image the changes you made to the docker container
     $ docker commit <container_name> <image_name>
     ```
  
+#### ⚙ Clean up all resources
+```console
+$ docker system prune -a
+```
+
 ## ✔ Check your installation
 Test whether the following tutorial runs as expected.
 1. From the docker desktop GUI, open up a shell.
