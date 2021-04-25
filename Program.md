@@ -6,7 +6,7 @@
 | 20 min | ⏸ break | |
 | 1.5 hr | Advanced YARP: YARP manager, YARP RF Modules, YARP devices w/ tutorials | [@traversaro](https://github.com/traversaro) |
 | 10 min | ⏸ break | |
-| 30 min | Wrap-up: How to contact the iCub team | [@traversaro](https://github.com/traversaro) |
+| 30 min | Wrap-up: how to contact the iCub team | [@traversaro](https://github.com/traversaro) |
 
 - 📖 [Introduction to YARP](../blob/master/material/slides/yarp.pdf)
 - 🔨 [`tutorial_yarp-basics`](https://github.com/vvv-school/tutorial_yarp-basics)
