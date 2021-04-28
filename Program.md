@@ -32,7 +32,7 @@ Try out yourself:
 
 - 📖 [Robot Control](../blob/master/material/slides/motor-control.pdf)
 - 🔨 [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
-- 🔨 [`tutorial_cartesian-interface`](https://github.com/vvv-school/cartesian-interface)
+- 🔨 [`tutorial_cartesian-interface`](https://github.com/vvv-school/tutorial_cartesian-interface)
 - 🔨 [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
 
 Try out yourself:
