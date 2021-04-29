@@ -51,7 +51,7 @@ Try out yourself:
 | 1.75 hr | Robot vision assignment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
 | 30 min | Wrap-up: <ul> <li>robot-bazaar</li> <li>apps deployment</li> </ul> | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco)|
 
-- 📖 [Robot Vision](../blob/master/material/slides/robotVision.pdf)
+- 📖 [Robot Vision](../blob/master/material/slides/Training_vision.pdf)
 - 🔨 [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally)
 - 🔨 [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv)
 - 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob/generate)
