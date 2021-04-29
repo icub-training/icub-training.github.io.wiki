@@ -48,7 +48,9 @@ Try out yourself:
 | :---: | :--- | :--- |
 | 1.5 hr | Robot vision w/ tutorials | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
 | 15 min | ⏸ break | |
-| 1.75 hr | Robot vision assignment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
+| 45 hr | Robot vision assignment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
+| 15 min | ⏸ break | |
+| 45 hr | Robot vision assignment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
 | 30 min | Wrap-up: <ul> <li>robot-bazaar</li> <li>apps deployment</li> </ul> | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco)|
 
 - 📖 [Robot Vision](../blob/master/material/slides/Training_vision.pdf)
