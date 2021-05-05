@@ -70,7 +70,10 @@ $ docker system prune -a
 
 ### 🔨 Troubleshooting docker
 - Stick to standard terminals when launching docker commands. We spotted problems when dealing with terminals opened up from within the Docker GUI in Windows.
-- If you lose the graphics interface from within the docker container, just start it over by yielding again `start-vnc-session.sh`.
+- If you lose the graphics interface from within the docker container, just start it over by launching again:
+    ```console
+    $ start-vnc-session.sh
+    ```
 
 ## ✔ Check your installation
 Test whether the following tutorial runs as expected.
