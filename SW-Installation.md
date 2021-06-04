@@ -84,8 +84,8 @@ Test whether the following tutorial runs as expected.
     $ cd tutorial_cartesian-interface/smoke-test
     $ ./test.sh
     ```
-    ⚠ Copy'n'paste does not work from the host to the docker desktop GUI.
-    To get around this, simply browse this web page from within the docker desktop straight away: this time, copy'n'paste will work!
+    ⚠ Copy-paste does not work from the host to the docker desktop GUI.
+    To get around this, simply browse this web page from within the docker desktop straight away: this time, copy-paste will work!
 
 | You should get the outcome below 🎉 |
 | :---: |
@@ -97,6 +97,7 @@ You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrast
 - Visit the [Gitpod Integrations](https://gitpod.io/integrations) and make sure that all GitHub options are ticked in.
 - Install the [Gitpod browser extension](https://www.gitpod.io/docs/browser-extension/#browser-extension).
 - Learn how to deal with our [Gitpod-enabled repositories](https://github.com/robotology/community/discussions/459).
+- Browse the hands-on repositories and try out Gitpod. 
 
 ## 🤔 Problems?
 Should you experience any problem, don't hesitate to contact us by posting to our
