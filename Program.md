@@ -2,11 +2,11 @@
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
-| 1.5 hr | YARP basics: <ul> <li>YARP ports</li> <li>tutorials</li> </ul> | [@traversaro](https://github.com/traversaro) |
+| 1.5 hr | YARP basics: <ul> <li>YARP ports</li> <li>tutorials</li> </ul> | [@traversaro](https://github.com/traversaro) [@Nicogene](https://github.com/Nicogene)|
 | 20 min | ⏸ break | |
-| 1.5 hr | Advanced YARP: <ul> <li>YARP devices</li> <li>YARP tools</li> <li>tutorials</li> </ul> | [@traversaro](https://github.com/traversaro) |
+| 1.5 hr | Advanced YARP: <ul> <li>YARP devices</li> <li>YARP tools</li> <li>tutorials</li> </ul> | [@traversaro](https://github.com/traversaro) [@Nicogene](https://github.com/Nicogene) |
 | 10 min | ⏸ break | |
-| 30 min | Wrap-up: how to contact the iCub team | [@traversaro](https://github.com/traversaro) |
+| 30 min | Wrap-up: how to contact the iCub team | [@traversaro](https://github.com/traversaro) [@Nicogene](https://github.com/Nicogene) |
 
 - 📖 [Introduction to YARP](../blob/master/material/slides/yarp.pdf)
 - 🔨 [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
