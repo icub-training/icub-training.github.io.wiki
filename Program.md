@@ -1,3 +1,5 @@
+The time slots assigned to the topics are only indicative and may be adapted if required. 
+
 ### 📅 Day 1
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
