@@ -1,13 +1,10 @@
 ## ℹ Introduction
-Official guidelines for installing the software on different platforms can be browsed on our online [🌐 manual](https://icub-tech-iit.github.io/documentation/sw_installation).
-
-⚠ However, we warmly recommend that you proceed with installing the [**docker image**](#-instructions-to-run-the-docker-container-locally)
-we provide for the training (see below).
+Please, install the [**docker image**](#-instructions-to-run-the-docker-container-locally) we provide for the training (see below).
 
 This is methodologically relevant as we aim to maximize the effectiveness of training hours by focusing on the content
 of the course rather than spending time troubleshooting installation snags that may arise along the way.
 
-At any rate, you can inspect the [docker recipe](../blob/master/dockerfiles/Dockerfile) to get an idea of the installation steps.
+Instead, if you want to install the software yourself, you can browse our official [🌐 manual](https://icub-tech-iit.github.io/documentation/sw_installation). At any rate, to tailor the installation to the specific needs of the training, you ought to inspect the steps in the [docker recipe](../blob/master/dockerfiles/Dockerfile) and apply the required options. 
 
 ## 🐳 Instructions to run the Docker container locally
 To run the docker container, go through the following steps:
