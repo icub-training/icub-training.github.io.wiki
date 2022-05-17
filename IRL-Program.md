@@ -18,13 +18,13 @@ Find below a typical program of an [IRL](https://www.urbandictionary.com/define.
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
-| 09:00–10:30 | ... | ... |
+| 09:00–10:30 | YARP Basics + tutorials | [@Nicogene](https://github.com/Nicogene) |
 | 10:30–10:45 | ☕ coffee break | |
-| 10:45–12:30 | ... | ... |
+| 10:45–12:30 | YARP Advanced + tutorials  | [@Nicogene](https://github.com/Nicogene) |
 | 12:30–13:30 | 🍝 lunch break | |
-| 13:30–15:30 | ... | ... |
+| 13:30–15:30 | Docker basics and Application Deployment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
 | 15:30–15:45 | ☕ coffee break | |
-| 15:45–16:00 | Wrap-up: ... | ... |
+| 15:45–16:00 | Wrap-up: robot-bazaar + follow up | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
 
 ---
 
