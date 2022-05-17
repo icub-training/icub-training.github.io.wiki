@@ -4,13 +4,13 @@ Find below a typical program of an [IRL](https://www.urbandictionary.com/define.
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
-| 09:00–10:30 | <ul> <li>Introduction</li> <li>Documentation</li> <li>Wiring</li> </ul> | [@gsisinna](https://github.com/gsisinna), [@Uboldi80](https://github.com/Uboldi80) |
+| 09:00–10:30 | <ul> <li>Introduction</li> <li>Documentation</li> <li>Wiring</li> </ul> | [@gsisinna](https://github.com/gsisinna) [@Uboldi80](https://github.com/Uboldi80) |
 | 10:30–10:45 | ☕ coffee break | |
-| 10:45–12:30 | <ul> <li>Electronics</li> <li>Firmware</li> </ul> | [@gsisinna](https://github.com/gsisinna), [@Uboldi80](https://github.com/Uboldi80) |
+| 10:45–12:30 | <ul> <li>Electronics</li> <li>Firmware</li> </ul> | [@gsisinna](https://github.com/gsisinna) [@Uboldi80](https://github.com/Uboldi80) |
 | 12:30–13:30 | 🍝 lunch break | |
-| 13:30–15:30 | <ul> <li>Mechanics</li> <li>Tendons hands-on</li> </ul> | [@gsisinna](https://github.com/gsisinna), [@Uboldi80](https://github.com/Uboldi80), [@GiacomoVassallo13](https://github.com/GiacomoVassallo13) |
+| 13:30–15:30 | <ul> <li>Mechanics</li> <li>Tendons hands-on</li> </ul> | [@gsisinna](https://github.com/gsisinna) [@Uboldi80](https://github.com/Uboldi80), [@GiacomoVassallo13](https://github.com/GiacomoVassallo13) |
 | 15:30–15:45 | ☕ coffee break | |
-| 15:45–16:00 | Wrap-up: <ul> <li>Robot Calibration</li> <li>Q&A</li> </ul> | [@gsisinna](https://github.com/gsisinna), [@Uboldi80](https://github.com/Uboldi80) |
+| 15:45–16:00 | Wrap-up: <ul> <li>Robot Calibration</li> <li>Q&A</li> </ul> | [@gsisinna](https://github.com/gsisinna) [@Uboldi80](https://github.com/Uboldi80) |
 
 ---
 
@@ -24,7 +24,7 @@ Find below a typical program of an [IRL](https://www.urbandictionary.com/define.
 | 12:30–13:30 | 🍝 lunch break | |
 | 13:30–15:30 | Docker basics and Application Deployment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
 | 15:30–15:45 | ☕ coffee break | |
-| 15:45–16:00 | Wrap-up: robot-bazaar + follow up | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
+| 15:45–16:00 | Wrap-up: <ul> <li>Robot Bazaar</li> <li>Follow up</li> </ul>| [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
 
 - 📖 [Introduction to YARP](../blob/master/material/slides/yarp.pdf)
 - 🔨 [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
