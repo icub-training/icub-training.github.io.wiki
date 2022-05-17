@@ -8,7 +8,7 @@ Find below a typical program of an [IRL](https://www.urbandictionary.com/define.
 | 10:30–10:45 | ☕ coffee break | |
 | 10:45–12:30 | <ul> <li>Electronics</li> <li>Firmware</li> </ul> | [@gsisinna](https://github.com/gsisinna) [@Uboldi80](https://github.com/Uboldi80) |
 | 12:30–13:30 | 🍝 lunch break | |
-| 13:30–15:30 | <ul> <li>Mechanics</li> <li>Tendons hands-on</li> </ul> | [@gsisinna](https://github.com/gsisinna) [@Uboldi80](https://github.com/Uboldi80), [@GiacomoVassallo13](https://github.com/GiacomoVassallo13) |
+| 13:30–15:30 | <ul> <li>Mechanics</li> <li>Tendons hands-on</li> </ul> | [@gsisinna](https://github.com/gsisinna) [@Uboldi80](https://github.com/Uboldi80) [@GiacomoVassallo13](https://github.com/GiacomoVassallo13) |
 | 15:30–15:45 | ☕ coffee break | |
 | 15:45–16:00 | Wrap-up: <ul> <li>Robot Calibration</li> <li>Q&A</li> </ul> | [@gsisinna](https://github.com/gsisinna) [@Uboldi80](https://github.com/Uboldi80) |
 
