@@ -1,4 +1,5 @@
-Find below a typical program of an online crash course. 
+Find below a typical program of an online crash course.
+
 The time slots assigned to the topics are only indicative and may be adapted if required. 
 
 ### 📅 Day 1
