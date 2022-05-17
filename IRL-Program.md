@@ -4,13 +4,13 @@ Find below a typical program of an [IRL](https://www.urbandictionary.com/define.
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
-| 09:00–10:30 | ... | ... |
+| 09:00–10:30 | Introduction + Documentation + Wirings | Gabriele Sisinna, Paolo Uboldi |
 | 10:30–10:45 | ☕ coffee break | |
-| 10:45–12:30 | ... | ... |
+| 10:45–12:30 | Electronics + Firmware | Gabriele Sisinna, Paolo Uboldi |
 | 12:30–13:30 | 🍝 lunch break | |
-| 13:30–15:30 | ... | ... |
+| 13:30–15:30 | Mechanics + Tendons Hands-on | Gabriele Sisinna, Paolo Uboldi, Giacomo Vassallo |
 | 15:30–15:45 | ☕ coffee break | |
-| 15:45–16:00 | Wrap-up: ... | ... |
+| 15:45–16:00 | Wrap-up: Robot Calibration + Open questions | Gabriele Sisinna, Paolo Uboldi |
 
 ---
 
