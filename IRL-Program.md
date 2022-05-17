@@ -1,3 +1,5 @@
+Find below a typical program of an [IRL](https://www.urbandictionary.com/define.php?term=irl) crash course held in presence.
+
 The time slots assigned to the topics are only indicative and may be adapted if required. 
 
 ### 📅 Day 1
@@ -25,29 +27,6 @@ Try out yourself:
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
-| 1 hr | Joint control w/ tutorial | [@pattacini](https://github.com/pattacini) |
-| 10 min | ⏸ break | |
-| 1 hr | Cartesian control w/ tutorial | [@pattacini](https://github.com/pattacini) |
-| 20 min | ⏸ break | |
-| 1 hr | Gaze control w/ tutorial | [@pattacini](https://github.com/pattacini) |
-| 30 min | Wrap-up: <ul> <li>robotology community</li> <li>how to follow up</li> </ul> | [@pattacini](https://github.com/pattacini) |
-
-- 📖 [Robot Control](../blob/master/material/slides/motor-control.pdf)
-- 🔨 [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
-- 🔨 [`tutorial_cartesian-interface`](https://github.com/vvv-school/tutorial_cartesian-interface)
-- 🔨 [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
-
-Try out yourself:
-- 🎖 [`assignment_make-it-roll`](https://github.com/vvv-school/assignment_make-it-roll/generate)
-- 🎖 [`assignment_grasp-it`](https://github.com/vvv-school/assignment_grasp-it/generate)
-- 💫 [`icub-gazebo-grasping-sandbox`](https://github.com/robotology/icub-gazebo-grasping-sandbox)
-
----
-
-### 📅 Day 3
-
-| 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
-| :---: | :--- | :--- |
 | 1.5 hr | Robot vision w/ tutorials | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
 | 20 min | ⏸ break | |
 | 1.5 hr | Robot vision assignment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
@@ -58,3 +37,27 @@ Try out yourself:
 - 🔨 [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally)
 - 🔨 [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv)
 - 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob/generate)
+
+---
+
+### 📅 Day 3
+
+| 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
+| :---: | :--- | :--- |
+| 09:00–10:30 | Joint control w/ tutorial | [@pattacini](https://github.com/pattacini) |
+| 10:30–10:45 | ☕ coffee break | |
+| 10:45–12:30 | Cartesian control w/ tutorial | [@pattacini](https://github.com/pattacini) |
+| 12:30–13:30 | 🍝 lunch break | |
+| 13:30–15:30 | Gaze control w/ tutorial | [@pattacini](https://github.com/pattacini) |
+| 15:30–15:45 | ☕ coffee break | |
+| 15:45–16:00 | Wrap-up: <ul> <li>robotology community</li> <li>how to follow up</li> </ul> | [@pattacini](https://github.com/pattacini) |
+
+- 📖 [Robot Control](../blob/master/material/slides/motor-control.pdf)
+- 🔨 [`tutorial_joint-interface`](https://github.com/vvv-school/tutorial_joint-interface)
+- 🔨 [`tutorial_cartesian-interface`](https://github.com/vvv-school/tutorial_cartesian-interface)
+- 🔨 [`tutorial_gaze-interface`](https://github.com/vvv-school/tutorial_gaze-interface)
+
+Try out yourself:
+- 🎖 [`assignment_make-it-roll`](https://github.com/vvv-school/assignment_make-it-roll/generate)
+- 🎖 [`assignment_grasp-it`](https://github.com/vvv-school/assignment_grasp-it/generate)
+- 💫 [`icub-gazebo-grasping-sandbox`](https://github.com/robotology/icub-gazebo-grasping-sandbox)
