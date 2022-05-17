@@ -26,6 +26,14 @@ Find below a typical program of an [IRL](https://www.urbandictionary.com/define.
 | 15:30–15:45 | ☕ coffee break | |
 | 15:45–16:00 | Wrap-up: robot-bazaar + follow up | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
 
+- 📖 [Introduction to YARP](../blob/master/material/slides/yarp.pdf)
+- 🔨 [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
+- 🔨 [`tutorial_yarp-basics`](https://github.com/vvv-school/tutorial_yarp-basics)
+- 🔨 [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
+
+Try out yourself:
+- 🔨 [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
+- 🎖 [`assignment_yarp-find-rgb`](https://github.com/vvv-school/assignment_yarp-find-rgb/generate)
 ---
 
 ### 📅 Day 3
