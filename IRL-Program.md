@@ -6,20 +6,13 @@ The time slots assigned to the topics are only indicative and may be adapted if 
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
-| 1.5 hr | YARP basics: <ul> <li>YARP ports</li> <li>tutorials</li> </ul> | [@traversaro](https://github.com/traversaro) [@Nicogene](https://github.com/Nicogene)|
-| 20 min | ⏸ break | |
-| 1.5 hr | Advanced YARP: <ul> <li>YARP devices</li> <li>YARP tools</li> <li>tutorials</li> </ul> | [@traversaro](https://github.com/traversaro) [@Nicogene](https://github.com/Nicogene) |
-| 10 min | ⏸ break | |
-| 30 min | Wrap-up: how to contact the iCub team | [@traversaro](https://github.com/traversaro) [@Nicogene](https://github.com/Nicogene) |
-
-- 📖 [Introduction to YARP](../blob/master/material/slides/yarp.pdf)
-- 🔨 [`tutorial_yarp-producer-consumer`](https://github.com/vvv-school/tutorial_yarp-producer-consumer)
-- 🔨 [`tutorial_yarp-basics`](https://github.com/vvv-school/tutorial_yarp-basics)
-- 🔨 [`tutorial_yarpmanager`](https://github.com/vvv-school/tutorial_yarpmanager)
-
-Try out yourself:
-- 🔨 [`tutorial_RFModule-simple`](https://github.com/vvv-school/tutorial_RFModule-simple)
-- 🎖 [`assignment_yarp-find-rgb`](https://github.com/vvv-school/assignment_yarp-find-rgb/generate)
+| 09:00–10:30 | ... | ... |
+| 10:30–10:45 | ☕ coffee break | |
+| 10:45–12:30 | ... | ... |
+| 12:30–13:30 | 🍝 lunch break | |
+| 13:30–15:30 | ... | ... |
+| 15:30–15:45 | ☕ coffee break | |
+| 15:45–16:00 | Wrap-up: ... | ... |
 
 ---
 
@@ -27,16 +20,13 @@ Try out yourself:
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
 | :---: | :--- | :--- |
-| 1.5 hr | Robot vision w/ tutorials | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
-| 20 min | ⏸ break | |
-| 1.5 hr | Robot vision assignment | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco) |
-| 10 min | ⏸ break | |
-| 30 min | Wrap-up: <ul> <li>robot-bazaar</li> <li>apps deployment</li> </ul> | [@vtikha](https://github.com/vtikha) [@vvasco](https://github.com/vvasco)|
-
-- 📖 [Robot Vision](../blob/master/material/slides/Training_vision.pdf)
-- 🔨 [`tutorial_find-wally`](https://github.com/vvv-school/tutorial_find-wally)
-- 🔨 [`tutorial_yarp-opencv`](https://github.com/vvv-school/tutorial_yarp-opencv)
-- 🎖 [`assignment_closest-blob`](https://github.com/vvv-school/assignment_closest-blob/generate)
+| 09:00–10:30 | ... | ... |
+| 10:30–10:45 | ☕ coffee break | |
+| 10:45–12:30 | ... | ... |
+| 12:30–13:30 | 🍝 lunch break | |
+| 13:30–15:30 | ... | ... |
+| 15:30–15:45 | ☕ coffee break | |
+| 15:45–16:00 | Wrap-up: ... | ... |
 
 ---
 
