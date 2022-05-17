@@ -1,7 +1,5 @@
 Find below a typical program of an [IRL](https://www.urbandictionary.com/define.php?term=irl) crash course held in presence.
 
-The time slots assigned to the topics are only indicative and may be adapted if required. 
-
 ### 📅 Day 1
 
 | 🕘 | 🏫 Topic | 👨‍🏫 Instructors |
