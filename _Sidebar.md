@@ -5,5 +5,5 @@
 - 📚 [**Gearing up Tutorials**](Gearing-up-Tutorials)
 
 ### Program & material
-- 📆 [**Program**](Program)
+- 📆 [**Online Program**](Online-Program)
 
