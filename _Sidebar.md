@@ -6,4 +6,5 @@
 
 ### Program & material
 - 📆 [**Online Program**](Online-Program)
+- 📆 [**IRL Program**](IRL-Program)
 
