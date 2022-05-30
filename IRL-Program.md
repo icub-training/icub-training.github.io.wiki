@@ -12,6 +12,8 @@ Find below a typical program of an [IRL](https://www.urbandictionary.com/define.
 | 15:30–15:45 | ☕ coffee break | |
 | 15:45–16:00 | Wrap-up: <ul> <li>Robot Calibration</li> <li>Q&A</li> </ul> | [@gsisinna](https://github.com/gsisinna) [@Uboldi80](https://github.com/Uboldi80) |
 
+- 📖 [Robot Maintenance](../blob/master/material/slides/icub-maintenance-extended.pptx)
+
 ---
 
 ### 📅 Day 2
