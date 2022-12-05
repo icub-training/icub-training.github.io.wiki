@@ -12,4 +12,4 @@ To gear up in view of the training, you might want to explore the following tuto
 - [The complete guide to Git](https://git-scm.com/doc)
 - [Hello World in GitHub](https://guides.github.com/activities/hello-world)
 - [Git and GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources)
-- [GitHub Learning Lab](https://lab.github.com)
+- [GitHub Skills](https://skills.github.com)
