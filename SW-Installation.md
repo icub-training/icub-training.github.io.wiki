@@ -88,14 +88,6 @@ Test whether the following tutorial runs as expected.
 | :---: |
 | ![](https://github.com/vvv-school/tutorial_cartesian-interface/blob/master/assets/output.gif) |
 
-## ☁ Instructions to run the Docker container on the web
-You may consider relying on the [Gitpod Cloud IDE](https://gitpod.io) as infrastructure to run the docker image on the cloud:
-- Use your GitHub credentials to sign up for Gitpod. You will have [**50 hours/month**](https://www.gitpod.io/pricing) free on public and private repositories.
-- Visit the [Gitpod Integrations](https://gitpod.io/integrations) and make sure that all GitHub options are ticked in.
-- Install the [Gitpod browser extension](https://www.gitpod.io/docs/browser-extension/#browser-extension).
-- Learn how to deal with our [Gitpod-enabled repositories](https://github.com/robotology/community/discussions/459).
-- Browse the hands-on repositories and try out Gitpod. 
-
 ## 🤔 Problems?
 Should you experience any problem, don't hesitate to contact us by posting to our
 [👋 **Q&A** system](https://github.com/icub-training/icub-training.github.io/issues).
